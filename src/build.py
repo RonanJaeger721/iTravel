@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Builds the static iTravel site: python3 src/build.py  (writes HTML into the repo root)."""
 from pathlib import Path
-import json
+import json, hashlib
+V = lambda f: hashlib.md5((Path(__file__).resolve().parent.parent / f).read_bytes()).hexdigest()[:8]
 
 ROOT = Path(__file__).resolve().parent.parent
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
@@ -58,7 +59,7 @@ def head(title, desc, path, og_img):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/site.css?v={V('assets/css/site.css')}">
 </head>"""
 
 def header(path, light=False):
@@ -103,9 +104,9 @@ def footer(extra_js=""):
   </div>
 </footer>
 <a class="fab" href="{wa(WA_H, "Hi iTravel! I'd like help planning a trip.")}" target="_blank" rel="noopener" aria-label="Chat with iTravel on WhatsApp">{SVG['wa']}</a>
-<script src="/assets/js/data.js"></script>
-<script src="/assets/js/site.js"></script>
-<script src="/assets/js/chat.js"></script>{extra_js}
+<script src="/assets/js/data.js?v={V('assets/js/data.js')}"></script>
+<script src="/assets/js/site.js?v={V('assets/js/site.js')}"></script>
+<script src="/assets/js/chat.js?v={V('assets/js/chat.js')}"></script>{extra_js}
 </body>
 </html>"""
 
