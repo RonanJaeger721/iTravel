@@ -238,6 +238,10 @@
     $$("[data-dest]", cal).forEach(a => a.addEventListener("click", () => { const s = $("#s-dest"); if (s) s.value = a.dataset.dest; }));
   }
 
+  /* club slides rail */
+  const sl = $("#slides");
+  if (sl) $$("[data-rail2]").forEach(b => b.addEventListener("click", () => sl.scrollBy({ left: (b.dataset.rail2 === "next" ? 1 : -1) * sl.clientWidth * .8, behavior: "smooth" })));
+
   /* lightbox */
   const lb = $("#lb");
   if (lb) {

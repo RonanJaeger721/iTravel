@@ -44,7 +44,8 @@ window.IT = {
     { month: "October 2027", country: "Japan", theme: "Robotics, Innovation & Culture", img: "1526481280693-3bfa7568e0f3", points: ["Robotics & advanced technology", "Culture, tradition & modern living", "Innovation & research"] },
     { month: "November 2027", country: "Dubai, UAE", theme: "Business & Entrepreneurship", img: "1512453979798-5ea266f8880c", points: ["Global business & trade", "Entrepreneurship & innovation", "Urban development & smart cities"] },
     { month: "December 2027", country: "Denmark", theme: "Sustainability & Green Technology", img: "1620573697791-4ec33259833e", points: ["Sustainability & renewable energy", "Green innovation & clean technology", "Design, innovation & creative industries"] },
-    { month: "Also available", country: "United Kingdom", theme: "Universities & Academic Exposure", img: "1533929736458-ca588d08c8be", points: ["University visits", "Academic exposure", "Career pathways"] },
+    { month: "Also available", country: "United Kingdom", theme: "Universities, Academic Exposure & History", img: "1533929736458-ca588d08c8be", points: ["University visits", "Academic exposure", "History & heritage"] },
+    { month: "Also available", country: "Taiwan", theme: "Electronics & Industrial Innovation", img: "1598935898639-81586f7d2129", points: ["Electronics & semiconductors", "Industrial innovation", "Technology & culture"] },
   ],
   shirts: [
     { img: "shirt1", name: "Road Trip Rebel", line: "Adventure seeker · loves the open road" },
@@ -55,5 +56,9 @@ window.IT = {
     { img: "shirt6", name: "Adrenaline Junkie", line: "More thrills, more views, same passport" },
     { img: "shirt7", name: "Safari Soul", line: "Wildlife · nature · discover" },
     { img: "shirt8", name: "Runner at Heart", line: "Cardio counts as sightseeing" },
+    { img: "shirt9", name: "Budget Boss", line: "Big trips, smart spends, bigger stories" },
+    { img: "shirt12", name: "The Island Lover", line: "Turquoise water and slow island days" },
+    { img: "shirt11", name: "History Hunter", line: "Ancient places, real stories, timeless memories" },
+    { img: "shirt10", name: "We Be Trippin'", line: "Boarding pass HRE → DXB · Memories: unlimited" },
   ],
 };

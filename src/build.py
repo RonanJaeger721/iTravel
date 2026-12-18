@@ -100,7 +100,7 @@ def footer(extra_js=""):
         <li><a href="mailto:info@itravel.co.zw">info@itravel.co.zw</a></li></ul></div>
     </div>
     <div class="bot"><span>© <span data-year>2026</span> iTravel Holidays. iTravel Club is a subsidiary of iTravel Holidays. All rights reserved.</span>
-      <a class="credit" href="https://wa.me/263789937251" target="_blank" rel="noopener">Designed &amp; Developed by Jaeger Media &amp; Technologies (Pvt) Ltd</a></div>
+      <a class="credit" href="https://www.jaegermedia.co.zw/" target="_blank" rel="noopener" title="Visit Jaeger Media">Designed &amp; Developed by Jaeger Media &amp; Technologies (Pvt) Ltd ↗</a></div>
   </div>
 </footer>
 <a class="fab" href="{wa(WA_H, "Hi iTravel! I'd like help planning a trip.")}" target="_blank" rel="noopener" aria-label="Chat with iTravel on WhatsApp">{SVG['wa']}</a>
@@ -283,11 +283,13 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
     <div class="head"><div class="l"><span class="eyebrow rv">Our travel philosophy</span><h2 class="rv d1">Different destinations. <span class="sc">Same vibe.</span></h2></div>
       <p class="lead rv d2" style="max-width:42ch">Small groups, big connections. Curated journeys, extraordinary destinations, and a community that belongs.</p></div>
     <div class="pillars">
-      <div class="pillar rv"><span class="no">01</span><b>Explore</b><span>New places, handpicked and premium.</span></div>
-      <div class="pillar rv d1"><span class="no">02</span><b>Connect</b><span>Amazing people who travel like you.</span></div>
-      <div class="pillar rv d2"><span class="no">03</span><b>Experience</b><span>Unique moments beyond the ordinary.</span></div>
-      <div class="pillar rv d3"><span class="no">04</span><b>Belong</b><span>A community of lifelong connections.</span></div>
+      <div class="pillar rv"><span class="no">01</span><b>Explore</b><span>New places, new perspectives.</span></div>
+      <div class="pillar rv d1"><span class="no">02</span><b>Connect</b><span>Amazing people, meaningful conversations.</span></div>
+      <div class="pillar rv d2"><span class="no">03</span><b>Experience</b><span>Unique moments that become lasting memories.</span></div>
+      <div class="pillar rv d3"><span class="no">04</span><b>Belong</b><span>A community of like-minded travellers.</span></div>
+      <div class="pillar rv d4"><span class="no">05</span><b>Travel better</b><span>Handpicked destinations, premium stays and curated itineraries.</span></div>
     </div>
+    <p class="rv" style="margin-top:34px;font-family:var(--f-d);font-style:italic;font-size:clamp(1.4rem,2.4vw,2rem);color:#fff">Travel changes you. <span style="color:#ffb27a">New places, bolder stories, a brighter you.</span></p>
   </div>
 </section>
 
@@ -316,10 +318,10 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Who is iTravel Club for?</span><h2 class="rv d1">If you crave more, <span class="sc">you belong here.</span></h2></div></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">Who is iTravel Club for?</span><h2 class="rv d1">If you crave more, <span class="sc">you belong here.</span></h2></div><p class="lead rv d2" style="max-width:34ch">Different personalities. Same vibe.</p></div>
     <div class="who">
-      <div class="rv"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></i>The Explorers</div><div class="rv d1"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3v8a2 2 0 0 0 2 2v8M10 3v8M8 3v6M16 21V3c2.5 1 4 3.5 4 7h-4"/></svg></i>The Foodies</div><div class="rv d2"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 20l7-12 4 6 3-4 6 10z"/></svg></i>The Adventurers</div>
-      <div class="rv"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M5 10h14M7 6v15M17 6v15M4 3l8 1 8-1"/></svg></i>The Culture Lovers</div><div class="rv d1"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 9c-1 4-1 8 0 12M12 9C9 5 5 5 3 7M12 9c3-4 7-4 9-2M12 9c-2-3-2-6 0-7M12 9c3 0 5 2 5 4M3 21h18"/></svg></i>The Beach Seekers</div><div class="rv d2"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21V9h6v12M9 21V4h7v17M16 21v-9h5v9M2 21h20M12 8h1M12 12h1M12 16h1"/></svg></i>The City Chasers</div>
+      <div class="rv"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></i>The Explorers<small>Always curious. Always exploring.</small></div><div class="rv d1"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3v8a2 2 0 0 0 2 2v8M10 3v8M8 3v6M16 21V3c2.5 1 4 3.5 4 7h-4"/></svg></i>The Foodies<small>Good food. Bigger trips. Happier us.</small></div><div class="rv d2"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 20l7-12 4 6 3-4 6 10z"/></svg></i>The Adventurers<small>New places. Bigger stories.</small></div>
+      <div class="rv"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M5 10h14M7 6v15M17 6v15M4 3l8 1 8-1"/></svg></i>The Culture Lovers<small>Different places. Richer perspectives.</small></div><div class="rv d1"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 9c-1 4-1 8 0 12M12 9C9 5 5 5 3 7M12 9c3-4 7-4 9-2M12 9c-2-3-2-6 0-7M12 9c3 0 5 2 5 4M3 21h18"/></svg></i>The Beach Seekers<small>Turquoise waters. Salty air. Happier days.</small></div><div class="rv d2"><i><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21V9h6v12M9 21V4h7v17M16 21v-9h5v9M2 21h20M12 8h1M12 12h1M12 16h1"/></svg></i>The City Chasers<small>Iconic cities. Unforgettable moments.</small></div>
     </div>
   </div>
 </section>
@@ -327,7 +329,7 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
 <section class="sec sand">
   <div class="wrap">
     <div class="head"><div class="l"><span class="eyebrow rv">Meet the travel personalities</span><h2 class="rv d1">Wear your <span class="sc">travel personality.</span></h2>
-      <p class="lead rv d2">The exclusive iTravel Club T-shirt collection. Find yours, then ask us about sizes and availability.</p></div>
+      <p class="lead rv d2">The exclusive T-shirt collection: twelve travel personalities, in iTravel Club and iTravel Holidays editions. Find yours, then ask us about sizes and availability.</p></div>
       <a class="btn navy rv d2" href="{wa(WA_C, "Hi iTravel Club! I'd like to ask about the T-shirt collection — sizes and availability.")}" target="_blank" rel="noopener">{SVG['wa']}Ask about merch</a></div>
     <div class="shirts" id="shirts"></div>
   </div>
@@ -343,6 +345,15 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
       <div class="rv d3"><b>Exclusive merchandise</b><span>T-shirts and travel accessories</span></div>
       <div class="rv d4"><b>Make it a lifestyle</b><span>Travel. Connect. Belong.</span></div>
     </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">From the Club</span><h2 class="rv d1">Real experiences. <span class="sc">Real people.</span></h2>
+      <p class="lead rv d2">Different personalities, shared passports. Swipe through the Club story and tap any slide to view it full size.</p></div>
+      <div class="rail-ctl rv d2"><button data-rail2="prev" aria-label="Previous slides">{SVG['left']}</button><button data-rail2="next" aria-label="Next slides">{SVG['right']}</button></div></div>
+    <div class="slides" id="slides"><button data-lb="/assets/img/flyer_club_holiday.webp" aria-label="01 · More than just a holiday"><img loading="lazy" src="/assets/img/flyer_club_holiday.webp" alt="01 · More than just a holiday"><span>01 · More than just a holiday</span></button><button data-lb="/assets/img/flyer_whatis.webp" aria-label="02 · What is iTravel Club?"><img loading="lazy" src="/assets/img/flyer_whatis.webp" alt="02 · What is iTravel Club?"><span>02 · What is iTravel Club?</span></button><button data-lb="/assets/img/club03.webp" aria-label="03 · Our travel philosophy"><img loading="lazy" src="/assets/img/club03.webp" alt="03 · Our travel philosophy"><span>03 · Our travel philosophy</span></button><button data-lb="/assets/img/club05.webp" aria-label="05 · Meet the travel personalities"><img loading="lazy" src="/assets/img/club05.webp" alt="05 · Meet the travel personalities"><span>05 · Meet the travel personalities</span></button><button data-lb="/assets/img/club06.webp" aria-label="06 · Real experiences, real people"><img loading="lazy" src="/assets/img/club06.webp" alt="06 · Real experiences, real people"><span>06 · Real experiences, real people</span></button><button data-lb="/assets/img/club07.webp" aria-label="07 · What makes it special?"><img loading="lazy" src="/assets/img/club07.webp" alt="07 · What makes it special?"><span>07 · What makes it special?</span></button><button data-lb="/assets/img/club08.webp" aria-label="08 · Who is iTravel Club for?"><img loading="lazy" src="/assets/img/club08.webp" alt="08 · Who is iTravel Club for?"><span>08 · Who is iTravel Club for?</span></button><button data-lb="/assets/img/club09.webp" aria-label="09 · Be part of the journey"><img loading="lazy" src="/assets/img/club09.webp" alt="09 · Be part of the journey"><span>09 · Be part of the journey</span></button><button data-lb="/assets/img/flyer_community.webp" aria-label="10 · More than a destination"><img loading="lazy" src="/assets/img/flyer_community.webp" alt="10 · More than a destination"><span>10 · More than a destination</span></button></div>
   </div>
 </section>
 
@@ -374,7 +385,7 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
 
 # ---------------- EDUCATION ----------------
 education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
-                 "Learning beyond the classroom. Structured, safe international educational tours for Zimbabwean learners — 2027 calendar: Singapore, France, Italy, Germany, Spain, China, Japan, Dubai, Denmark and the UK.",
+                 "Learning beyond the classroom. Structured, safe international educational tours for Zimbabwean learners — 2027 calendar: Singapore, France, Italy, Germany, Spain, China, Japan, Dubai, Denmark, the UK and Taiwan.",
                  "/education/", U("1552832230-c0197dd311b5", 1200)) + header("/education/") + page_hero(
     "Global Education Tours · iTravel Club", 'Learning beyond <span class="sc" style="color:#ffb27a">the classroom.</span>',
     "We partner with schools to design safe, structured and enriching international tours that combine academics, industry exposure, cultural learning and personal growth.",
@@ -382,13 +393,11 @@ education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
 <main id="main">
 <section class="sec">
   <div class="wrap split">
-    <div><span class="eyebrow rv">Our mission</span><h2 class="rv d1" style="margin-top:14px">Create global <span class="sc">learners.</span></h2>
-      <p class="lead rv d2" style="margin-top:16px">To broaden learners' horizons through meaningful international experiences that inspire learning, leadership and global citizenship, connecting Zimbabwean learners to the world.</p>
-      <div class="tiles two rv d3" style="margin-top:26px">
-        <div class="tile"><div class="ic">{SVG['cap']}</div><div><b>Meaningful learning</b><span>Real-world exposure that complements the curriculum.</span></div></div>
-        <div class="tile"><div class="ic">{SVG['globe']}</div><div><b>Global exposure</b><span>Cultural immersion and a broader worldview.</span></div></div>
-        <div class="tile"><div class="ic">{SVG['users']}</div><div><b>Student development</b><span>Independence, confidence, leadership and life skills.</span></div></div>
-        <div class="tile"><div class="ic">{SVG['shield']}</div><div><b>Safety &amp; care</b><span>Well-managed, supervised and compliant tours.</span></div></div>
+    <div><span class="eyebrow rv">Executive summary</span><h2 class="rv d1" style="margin-top:14px">Connecting Zimbabwean learners <span class="sc">with the world.</span></h2>
+      <p class="lead rv d2" style="margin-top:16px">iTravel Club, the travel lifestyle division of iTravel Holidays, runs Global Education Tours: an international educational travel programme where students experience international education, explore industries, visit universities, take part in cultural exchanges and discover global innovation.</p>
+      <div class="vm rv d3">
+        <div><b>Our vision</b><p>To become a trusted educational travel partner for schools and institutions across Zimbabwe, connecting young learners to international opportunities through purposeful travel.</p></div>
+        <div><b>Our mission</b><p>To expand educational opportunities beyond the classroom and develop confident, independent and globally aware young people.</p></div>
       </div></div>
     <div class="media rv d1"><img loading="lazy" src="{U('1560969184-10fe8719e047', 1200)}" alt="Brandenburg Gate, Berlin"><div class="float">Germany · July 2027 · Innovation, science &amp; industry</div></div>
   </div>
@@ -397,7 +406,7 @@ education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
 <section class="sec sand">
   <div class="wrap">
     <div class="head"><div class="l"><span class="eyebrow rv">2027 tour calendar</span><h2 class="rv d1">A year of learning <span class="sc">beyond borders.</span></h2>
-      <p class="lead rv d2">International educational experiences that inspire, educate and open global opportunities for Zimbabwean students.</p></div></div>
+      <p class="lead rv d2">International educational experiences that inspire, educate and open global opportunities for Zimbabwean students. Customised destinations are also available based on your school's objectives and budget.</p></div></div>
     <div class="cal" id="cal"></div>
   </div>
 </section>
@@ -405,55 +414,86 @@ education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
 <section class="sec">
   <div class="wrap">
     <div class="head"><div class="l"><span class="eyebrow rv">Our educational programmes</span><h2 class="rv d1">What learners <span class="sc">experience</span></h2></div></div>
-    <div class="tiles">
-      <div class="tile rv"><div class="ic">{SVG['cap']}</div><div><b>University &amp; career exposure</b><span>Visit leading universities, interact with staff and explore future study options.</span></div></div>
-      <div class="tile rv d1"><div class="ic">{SVG['cog']}</div><div><b>STEM &amp; innovation tours</b><span>Technology, research and real-world innovation centres.</span></div></div>
+    <div class="tiles four">
+      <div class="tile rv"><div class="ic">{SVG['cap']}</div><div><b>University &amp; career exposure</b><span>International university visits, student engagement and career exploration.</span></div></div>
+      <div class="tile rv d1"><div class="ic">{SVG['cog']}</div><div><b>STEM &amp; innovation tours</b><span>Robotics, technology, science and innovation centres.</span></div></div>
       <div class="tile rv d2"><div class="ic">{SVG['chart']}</div><div><b>Industry &amp; factory visits</b><span>Manufacturing, automotive, electronics and global industries.</span></div></div>
-      <div class="tile rv"><div class="ic">{SVG['globe']}</div><div><b>Cultural exchange programmes</b><span>Interact with international students and immerse in local culture.</span></div></div>
-      <div class="tile rv d1"><div class="ic">{SVG['landmark']}</div><div><b>History &amp; heritage tours</b><span>World history, museums, architecture and civilisations.</span></div></div>
-      <div class="tile rv d2"><div class="ic">{SVG['trophy']}</div><div><b>Sports, leadership &amp; language</b><span>Sporting exchanges, entrepreneurship workshops and language immersion.</span></div></div>
+      <div class="tile rv d3"><div class="ic">{SVG['globe']}</div><div><b>Cultural exchange programmes</b><span>Interaction with international students, cultural immersion and language exposure.</span></div></div>
+      <div class="tile rv"><div class="ic">{SVG['landmark']}</div><div><b>History &amp; heritage tours</b><span>World history, museums, architecture and civilisations.</span></div></div>
+      <div class="tile rv d1"><div class="ic">{SVG['trophy']}</div><div><b>Sports &amp; youth exchange</b><span>International sporting experiences, training and teamwork.</span></div></div>
+      <div class="tile rv d2"><div class="ic">{SVG['users']}</div><div><b>Leadership &amp; entrepreneurship</b><span>Business exposure, entrepreneurship workshops and leadership development.</span></div></div>
+      <div class="tile rv d3"><div class="ic">{SVG['book']}</div><div><b>Language &amp; study programmes</b><span>Immersive learning and cultural experiences that build confidence and global competence.</span></div></div>
     </div>
+  </div>
+</section>
+
+<section class="sec sand">
+  <div class="wrap gains">
+    <div><span class="eyebrow rv">Why it matters</span><h2 class="rv d1" style="margin:14px 0 26px">Real learning <span class="sc">in the real world.</span></h2>
+      <ol class="nums rv d2">
+        <li><b>Broader perspectives</b><span>Builds global awareness and open-mindedness.</span></li>
+        <li><b>Real-world learning</b><span>Connects classroom knowledge to real-life applications.</span></li>
+        <li><b>Personal growth</b><span>Builds confidence, independence and leadership skills.</span></li>
+        <li><b>Global networks</b><span>Creates lasting friendships and future opportunities worldwide.</span></li>
+        <li><b>Future readiness</b><span>Inspires higher education, career goals and innovation.</span></li>
+      </ol></div>
+    <div class="card rv d1"><h3 style="margin-bottom:16px">What the school gains</h3>
+      <ul class="ticks" style="margin:0"><li>International learning opportunities</li><li>A stronger extracurricular offering</li><li>Practical career &amp; industry exposure</li><li>Cultural awareness &amp; global citizenship</li><li>Student leadership &amp; independence</li><li>International networking opportunities</li><li>Memorable, life-changing experiences</li><li>A distinguished educational programme</li></ul></div>
   </div>
 </section>
 
 <section class="sec navy">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">How it works</span><h2 class="rv d1">From first meeting to <span class="sc">showcase.</span></h2></div></div>
-    <div class="steps">
-      <div class="rv"><b>Plan together</b><span>We work with your school to select destinations, themes and learning goals.</span></div>
-      <div class="rv d1"><b>Customise the programme</b><span>Activities tailored to your curriculum, interests and student objectives.</span></div>
-      <div class="rv d2"><b>Prepare &amp; onboard</b><span>Student briefings, documentation and pre-travel orientation.</span></div>
-      <div class="rv d3"><b>Travel &amp; experience</b><span>A fully managed, supervised international learning journey.</span></div>
-      <div class="rv d4"><b>Reflect &amp; showcase</b><span>Post-tour reports, presentations and learning outcomes for the school community.</span></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">Implementation process</span><h2 class="rv d1">From first meeting <span class="sc">to take-off.</span></h2>
+      <p class="lead rv d2">A simple, structured process from planning to travel.</p></div></div>
+    <div class="steps eight">
+      <div class="rv"><b>Introductory meeting</b><span>Discuss the programme with school leadership.</span></div>
+      <div class="rv d1"><b>Identify objectives</b><span>Confirm student groups, interests and learning goals.</span></div>
+      <div class="rv d2"><b>Select a destination</b><span>Choose the most suitable destination and travel period.</span></div>
+      <div class="rv d3"><b>Develop the programme</b><span>Design the itinerary and educational activities.</span></div>
+      <div class="rv"><b>Present to parents</b><span>Share the detailed proposal and quotation.</span></div>
+      <div class="rv d1"><b>Confirm participation</b><span>Registrations, consent and bookings.</span></div>
+      <div class="rv d2"><b>Prepare for departure</b><span>Pre-departure briefings and final travel checks.</span></div>
+      <div class="rv d3"><b>The global learning experience</b><span>Students embark on their international journey.</span></div>
     </div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Partnership options</span><h2 class="rv d1">Flexible models for <span class="sc">every school</span></h2></div></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">How our school partnership works</span><h2 class="rv d1">Flexible models for <span class="sc">every school</span></h2></div></div>
     <div class="models">
-      <div class="model rv"><span class="k">Model 1</span><h3>Dedicated school tour</h3><p>A customised tour exclusively for your school, built around your curriculum and dates.</p></div>
-      <div class="model hl rv d1"><span class="k">Model 2</span><h3>Collaborative departures</h3><p>Join a shared tour with other participating schools on our scheduled 2027 calendar.</p></div>
-      <div class="model rv d2"><span class="k">Model 3</span><h3>Annual global learning plan</h3><p>A multi-year partnership with planned destinations and themes, year after year.</p></div>
+      <div class="model rv"><span class="k">Model 1</span><h3>Dedicated school tours</h3><p>An exclusive educational tour designed for your school.</p></div>
+      <div class="model hl rv d1"><span class="k">Model 2</span><h3>Collaborative school departures</h3><p>Join a shared tour with other participating schools.</p></div>
+      <div class="model rv d2"><span class="k">Model 3</span><h3>Annual educational travel partnership</h3><p>A longer-term partnership with a planned programme of destinations and learning themes.</p></div>
+    </div>
+    <div class="role rv">
+      <h3>Our role as your travel partner</h3>
+      <ul>{"".join(f"<li>{x}</li>" for x in ["Programme development","International ground coordination","Flights &amp; accommodation","Educational visit arrangements","Itinerary development","Travel documentation guidance","Travel insurance","Booking administration","Pre-departure preparation","On-tour coordination"])}</ul>
     </div>
   </div>
 </section>
 
 <section class="sec sand">
   <div class="wrap split rev">
-    <div><span class="eyebrow rv">Our commitment to safety</span><h2 class="rv d1" style="margin-top:14px">Student welfare <span class="sc">comes first.</span></h2>
-      <ul class="ticks rv d2"><li>Vetted international partners and venues</li><li>Experienced tour leaders and school supervision</li><li>Age-appropriate and well-managed itineraries</li><li>Comprehensive travel insurance</li><li>24/7 on-tour support</li><li>Parent and guardian consent with pre-departure briefings</li></ul>
-      <p class="rv d3" style="color:var(--muted)">We provide customised quotations per school covering destination, number of students and adults, travel duration, accommodation and activities. Where supplier conditions permit, structured instalment plans can make planning easier for families.</p></div>
-    <div class="media rv d1"><img loading="lazy" src="{U('1533929736458-ca588d08c8be', 1200)}" alt="Tower Bridge, London"><div class="float">United Kingdom · universities &amp; academic exposure</div></div>
+    <div><span class="eyebrow rv">Student safety &amp; welfare</span><h2 class="rv d1" style="margin-top:14px">Student welfare is <span class="sc">central to everything.</span></h2>
+      <ul class="ticks rv d2"><li>Age-appropriate activities &amp; accommodation</li><li>Responsible supervision (teachers &amp; accompanying adults)</li><li>Travel insurance &amp; emergency procedures</li><li>Parent/guardian consent &amp; pre-departure briefings</li><li>Clear travel, behavioural &amp; safeguarding guidelines</li><li>Medical &amp; dietary information coordination</li><li>Vetted international partners, experienced tour leaders and 24/7 on-tour support</li></ul>
+      <div class="fin rv d3"><b>Financial arrangements</b><p>We provide customised quotations based on your school's destination, number of students and adults, travel duration, accommodation and activities, and meals, insurance and applicable fees.</p><p>Where supplier conditions permit, structured instalment payment arrangements may be offered to make planning easier for families.</p></div></div>
+    <div class="media rv d1"><img loading="lazy" src="{U('1533929736458-ca588d08c8be', 1200)}" alt="Tower Bridge, London"><div class="float">United Kingdom · universities, academic exposure &amp; history</div></div>
   </div>
 </section>
+
 
 <section class="sec" id="partner">
   <div class="wrap split">
     <div><span class="eyebrow rv">Partner with iTravel Club</span><h2 class="rv d1" style="margin-top:14px">Let's take your <span class="sc">students further.</span></h2>
-      <p class="lead rv d2" style="margin-top:16px">We'd welcome the opportunity to arrange an introductory meeting with your school leadership to discuss destinations, student groups, objectives and suitable travel periods.</p>
-      <div class="flyers rv d3" style="margin-top:28px;grid-template-columns:repeat(2,1fr);max-width:420px">
+      <p class="lead rv d2" style="margin-top:16px">We'd welcome the opportunity to arrange an introductory meeting with your school leadership team to discuss potential destinations, student groups, educational objectives and suitable travel periods.</p>
+      <p class="rv d2">The future belongs to young people who understand the world, appreciate different cultures and can confidently engage with global opportunities. Let us take education beyond the classroom and create experiences that inspire curiosity, ambition and lifelong learning.</p>
+      <p class="rv d3" style="margin:26px 0 10px;font-weight:700;color:var(--navy)">The School Partnership Proposal, brochure &amp; flyers</p>
+      <div class="flyers docs rv d3">
+        <button data-lb="/assets/img/edu_proposal_a.webp" aria-label="School Partnership Proposal, pages 1 to 8"><img loading="lazy" src="/assets/img/edu_proposal_a.webp" alt="School Partnership Proposal pages"></button>
+        <button data-lb="/assets/img/edu_proposal_b.webp" aria-label="School Partnership Proposal, pages 9 to 16"><img loading="lazy" src="/assets/img/edu_proposal_b.webp" alt="School Partnership Proposal pages"></button>
+        <button data-lb="/assets/img/edu_brochure.webp" aria-label="Global Education Tours brochure"><img loading="lazy" src="/assets/img/edu_brochure.webp" alt="Global Education Tours brochure"></button>
         <button data-lb="/assets/img/flyer_edu_calendar.webp" aria-label="2027 Global Education Tour Calendar flyer"><img loading="lazy" src="/assets/img/flyer_edu_calendar.webp" alt="2027 Global Education Tour Calendar flyer"></button>
         <button data-lb="/assets/img/flyer_edu_tours.webp" aria-label="Global Educational Tours flyer"><img loading="lazy" src="/assets/img/flyer_edu_tours.webp" alt="Global Educational Tours flyer"></button>
       </div></div>
@@ -468,8 +508,8 @@ education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
         <div class="fl"><label for="s-n">Estimated students</label><select id="s-n" name="students" data-label="Estimated students"><option>10–20</option><option>21–40</option><option>41–60</option><option>60+</option><option>Not sure yet</option></select></div>
       </div>
       <div class="row">
-        <div class="fl"><label for="s-dest">Destination of interest</label><select id="s-dest" name="destination" data-label="Destination"><option>Open to recommendations</option><option>Singapore</option><option>France</option><option>Italy</option><option>Germany</option><option>Spain</option><option>China</option><option>Japan</option><option>Dubai, UAE</option><option>Denmark</option><option>United Kingdom</option></select></div>
-        <div class="fl"><label for="s-m">Partnership model</label><select id="s-m" name="model" data-label="Model"><option>Not sure yet</option><option>Dedicated school tour</option><option>Collaborative departure</option><option>Annual global learning plan</option></select></div>
+        <div class="fl"><label for="s-dest">Destination of interest</label><select id="s-dest" name="destination" data-label="Destination"><option>Open to recommendations</option><option>Singapore</option><option>France</option><option>Italy</option><option>Germany</option><option>Spain</option><option>China</option><option>Japan</option><option>Dubai, UAE</option><option>Denmark</option><option>United Kingdom</option><option>Taiwan</option><option>Custom destination</option></select></div>
+        <div class="fl"><label for="s-m">Partnership model</label><select id="s-m" name="model" data-label="Model"><option>Not sure yet</option><option>Dedicated school tour</option><option>Collaborative school departure</option><option>Annual educational travel partnership</option></select></div>
       </div>
       <div class="acts"><button class="btn wa" type="submit">{SVG['wa']}Send on WhatsApp</button><a class="btn ghost" href="mailto:info@itravel.co.zw?subject=Global%20Education%20Tours%20enquiry" style="color:var(--navy)">{SVG['mail']}Email instead</a></div>
       <p class="hint">WhatsApp opens to 0720 030 199 with your details filled in. Nothing is sent until you press send.</p>

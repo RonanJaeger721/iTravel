@@ -21,7 +21,7 @@
       return { html: `<p>Hi! 👋 I'm the iTravel assistant. Ask me about holiday packages and prices, the iTravel Club 2027 journeys, or Global Education Tours for schools.</p>`, chips: ["Show me all packages", "Cheapest holidays", "iTravel Club journeys", "Education tours for schools"] };
     // education tours
     if (has(q, ["school", "schools", "student", "students", "education", "educational", "learners", "learner", "university", "stem", "teacher", "excursion"])) {
-      const c = IT.edu2027.find(c => q.includes(norm(c.country).split(",")[0].trim()));
+      const c = IT.edu2027.find(c => q.includes(norm(c.country).split(",")[0].trim().split(" ")[0]));
       if (c) return { html: `<p><b>${esc(c.country)} — ${esc(c.month)}</b><br>${esc(c.theme)}.</p><ul>${c.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p>Pricing is quoted per school, based on student numbers, duration and activities.</p>`, wa: ["club", `Hi iTravel Club! I'd like a quote for an educational tour to ${c.country} (${c.month}).`], chips: ["How do education tours work?", "Partnership options", "Is it safe?"] };
       if (has(q, ["safe", "safety", "supervised", "insurance"]))
         return { html: `<p>Student welfare comes first:</p><ul><li>Vetted international partners and venues</li><li>Experienced tour leaders plus school supervision</li><li>Comprehensive travel insurance</li><li>24/7 on-tour support</li><li>Parent consent and pre-departure briefings</li></ul>`, chips: ["2027 tour calendar", "Partnership options"], link: ["/education/#partner", "Plan a school tour"] };
@@ -34,7 +34,7 @@
     // club
     if (has(q, ["club", "join", "member", "membership", "group", "groups", "journey", "journeys", "cruise", "2027", "merch", "shirt", "shirts", "tshirt", "t shirt"])) {
       if (has(q, ["merch", "shirt", "shirts", "tshirt", "t shirt"]))
-        return { html: `<p>The iTravel Club T-shirt collection has 8 travel personalities, including Road Trip Rebel, Sassy Jetsetter, Last Minute Legend, The Foodie, Safari Soul and more.</p>`, link: ["/club/#shirts", "See the collection"], wa: ["club", "Hi iTravel Club! I'd like to ask about the T-shirts — sizes and availability."] };
+        return { html: `<p>The iTravel Club T-shirt collection has 12 travel personalities, including Sassy Jetsetter, Road Trip Rebel, Last Minute Legend, The Foodie, Safari Soul, Budget Boss, The Island Lover, History Hunter and the "We Be Trippin\'" boarding-pass tee.</p>`, link: ["/club/#shirts", "See the collection"], wa: ["club", "Hi iTravel Club! I'd like to ask about the T-shirts — sizes and availability."] };
       const j = IT.journeys2027.find(j => q.includes(norm(j.name).split(" ")[0]));
       if (j) return { html: `<p><b>${esc(j.name)}</b>, iTravel Club small-group journey<br>${esc(j.dates)} · ${j.nights} nights<br>${esc(j.tag)}.</p><p>Spaces are limited. Reserve your interest and the team will send the itinerary and pricing.</p>`, wa: ["club", `Hi iTravel Club! I'd like to reserve interest in the ${j.name} journey (${j.dates}).`], chips: ["All 2027 journeys", "How do I join the club?"] };
       if (has(q, ["join", "member", "membership", "how"]))
