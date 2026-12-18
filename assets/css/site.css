@@ -409,7 +409,7 @@ section{position:relative}
 @media (max-width:900px){.cgrid{grid-template-columns:1fr}}
 
 /* footer */
-.ftr{background:var(--navy-deep);color:rgba(255,255,255,.78);padding:80px 0 30px;margin-top:0}
+.ftr{background:var(--navy-deep);color:rgba(255,255,255,.78);padding:80px 0 96px;margin-top:0}
 .ftr .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
 .ftr .lg img{width:210px;height:auto;margin-bottom:18px}
 .ftr h4{font-family:var(--f-b);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:16px}
