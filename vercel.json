@@ -3,10 +3,10 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
-    { "source": "/destinations", "destination": "/holidays/", "permanent": true },
-    { "source": "/tours", "destination": "/holidays/", "permanent": true },
-    { "source": "/tours/:dest", "destination": "/holidays/?dest=:dest", "permanent": true },
-    { "source": "/about-us", "destination": "/about/", "permanent": true }
+    { "source": "/destinations/", "destination": "/holidays/", "permanent": true },
+    { "source": "/tours/", "destination": "/holidays/", "permanent": true },
+    { "source": "/tours/:dest/", "destination": "/holidays/?dest=:dest#packages", "permanent": true },
+    { "source": "/about-us/", "destination": "/about/", "permanent": true }
   ],
   "headers": [
     { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
