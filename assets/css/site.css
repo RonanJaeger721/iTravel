@@ -1,4 +1,4 @@
-/* iTravel Holidays — site styles. Built by Jaeger Media. */
+/* iTravel Holidays - site styles. Built by Jaeger Media. */
 :root{
   --navy:#01386d; --navy-2:#022a52; --navy-deep:#03162d;
   --orange:#f95701; --orange-2:#ff7a2e; --green:#6ac414; --green-2:#58a80e;
@@ -146,7 +146,7 @@ section{position:relative}
 .head h2{margin-top:14px}
 .head .lead{margin-top:16px}
 
-/* three ways — expanding panels */
+/* three ways - expanding panels */
 .ways{display:flex;gap:14px;height:min(620px,78vh)}
 .way{position:relative;flex:1;border-radius:var(--r-l);overflow:hidden;color:#fff;transition:flex .7s var(--ease);min-width:0;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:28px}
 .way img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}

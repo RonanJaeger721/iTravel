@@ -134,8 +134,8 @@ def page_hero(eyebrow, h1, lead, img, crumb, alt=""):
 # ---------------- HOME ----------------
 STYLES = ["Beach & island", "City break", "Family", "Couples", "Culture"]
 style_opts = "".join(f"<option>{s}</option>" for s in STYLES)
-home = head("iTravel Holidays | Holiday packages from Zimbabwe — Catch flights. Collect moments.",
-            "Holiday packages from Harare with flights, visas and breakfast included — Dubai, Zanzibar, Thailand, Mauritius and more. Plus iTravel Club luxury small-group journeys and Global Education Tours for schools.",
+home = head("iTravel Holidays | Holiday packages from Zimbabwe | Catch flights. Collect moments.",
+            "Holiday packages from Harare with flights, visas and breakfast included: Dubai, Zanzibar, Thailand, Mauritius and more. Plus iTravel Club luxury small-group journeys and Global Education Tours for schools.",
             "/", U("1573843981267-be1999ff37cd", 1200)) + header("/") + f"""
 <main id="main">
 <section class="hero">
@@ -156,7 +156,7 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe — Catch flights
       <div class="top"><span>Boarding pass</span><span>iTravel · {SVG['plane'].replace('<svg', '<svg width="14" height="14" style="vertical-align:-2px"')}</span></div>
       <div class="route"><div class="code">HRE<small>Harare</small></div><div class="line">{SVG['plane']}</div><div class="code" style="text-align:right"><span id="f-code">ANY</span><small id="f-city">Anywhere</small></div></div>
       <div class="perf"></div>
-      <div class="fld"><label for="f-dest">Where to?</label><select id="f-dest"><option value="">Anywhere — show me everything</option></select></div>
+      <div class="fld"><label for="f-dest">Where to?</label><select id="f-dest"><option value="">Anywhere, show me everything</option></select></div>
       <div class="grid2" style="margin-top:12px">
         <div class="fld"><label for="f-style">Travel style</label><select id="f-style"><option value="">Any style</option>{style_opts}</select></div>
         <div class="fld"><label for="f-when">When</label><select id="f-when" aria-describedby="f-note">{MONTH_OPTS}</select></div>
@@ -183,7 +183,7 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe — Catch flights
 
 <section class="sec sand">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Popular packages</span><h2 class="rv d1">Flights, visa &amp; breakfast — <span class="sc">sorted.</span></h2></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">Popular packages</span><h2 class="rv d1">Flights, visa &amp; breakfast, <span class="sc">sorted.</span></h2></div>
       <div class="rail-ctl rv d2"><button data-rail="prev" aria-label="Previous packages">{SVG['left']}</button><button data-rail="next" aria-label="Next packages">{SVG['right']}</button></div></div>
     <div class="rail" id="rail" aria-label="Featured holiday packages"></div>
     <p style="margin-top:28px" class="rv"><a class="link" href="/holidays/">See all 16 packages {SVG['arrow'].replace('<svg','<svg width="16" height="16"')}</a></p>
@@ -240,7 +240,7 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe — Catch flights
 
 # ---------------- HOLIDAYS ----------------
 holidays = head("Holiday Packages from Zimbabwe | iTravel Holidays",
-                "16 holiday packages from Harare with flights, visa and breakfast included. Dubai, Zanzibar, Thailand, Bali, Mauritius, Cape Town, Japan, Egypt and more — prices per person.",
+                "16 holiday packages from Harare with flights, visa and breakfast included. Dubai, Zanzibar, Thailand, Bali, Mauritius, Cape Town, Japan, Egypt and more - prices per person.",
                 "/holidays/", U("1512453979798-5ea266f8880c", 1200)) + header("/holidays/") + page_hero(
     "Flights · Visa · Breakfast included", 'Holiday <span class="sc" style="color:#ffb27a">packages</span>',
     "Sixteen handpicked escapes, priced per person with return flights, visa and breakfast included. Filter by region or style, then enquire in one tap.",
@@ -271,7 +271,7 @@ holidays = head("Holiday Packages from Zimbabwe | iTravel Holidays",
 </main>""" + ENQ + footer()
 
 # ---------------- CLUB ----------------
-club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary",
+club = head("iTravel Club | Luxury small-group journeys | We don't do ordinary",
             "iTravel Club is a curated travel lifestyle community for luxury small-group journeys. Explore the 2027 Journey Collection: Dubai, Thailand, Zanzibar, Bali, a Mediterranean cruise and Japan.",
             "/club/", U("1613395877344-13d4a8e0d49e", 1200)) + header("/club/") + page_hero(
     "A subsidiary of iTravel Holidays", 'More than just a <span class="sc" style="color:#ffb27a">holiday.</span>',
@@ -306,11 +306,11 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
     <div class="media rv"><img loading="lazy" src="{U('1729490322330-fcf63a03df7e', 1200)}" alt="Friends on a luxury yacht at sea"><div class="float">Small groups · Handpicked stays · Gourmet dining</div></div>
     <div><span class="eyebrow rv">What makes it special</span><h2 class="rv d1" style="margin-top:14px">Real experiences. <span class="sc">Real people.</span></h2>
       <ul class="ticks rv d2">
-        <li><span><b>Handpicked destinations</b> — iconic places, incredible stays</span></li>
-        <li><span><b>Small groups</b> — travel with like-minded people</span></li>
-        <li><span><b>Unique experiences</b> — culture, adventure, wellness and more</span></li>
-        <li><span><b>Seamless travel</b> — flights, accommodation and curated itineraries</span></li>
-        <li><span><b>Memories for a lifetime</b> — more than a trip, it's a lifestyle</span></li>
+        <li><span><b>Handpicked destinations</b>: iconic places, incredible stays</span></li>
+        <li><span><b>Small groups</b>: travel with like-minded people</span></li>
+        <li><span><b>Unique experiences</b>: culture, adventure, wellness and more</span></li>
+        <li><span><b>Seamless travel</b>: flights, accommodation and curated itineraries</span></li>
+        <li><span><b>Memories for a lifetime</b>: more than a trip, it's a lifestyle</span></li>
       </ul>
       <p class="rv d3" style="font-family:var(--f-d);font-style:italic;font-size:1.3rem">It's the people that make the journey special.</p></div>
   </div>
@@ -330,7 +330,7 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
   <div class="wrap">
     <div class="head"><div class="l"><span class="eyebrow rv">Meet the travel personalities</span><h2 class="rv d1">Wear your <span class="sc">travel personality.</span></h2>
       <p class="lead rv d2">The exclusive T-shirt collection: twelve travel personalities, in iTravel Club and iTravel Holidays editions. Find yours, then ask us about sizes and availability.</p></div>
-      <a class="btn navy rv d2" href="{wa(WA_C, "Hi iTravel Club! I'd like to ask about the T-shirt collection — sizes and availability.")}" target="_blank" rel="noopener">{SVG['wa']}Ask about merch</a></div>
+      <a class="btn navy rv d2" href="{wa(WA_C, "Hi iTravel Club! I'd like to ask about the T-shirt collection: sizes and availability.")}" target="_blank" rel="noopener">{SVG['wa']}Ask about merch</a></div>
     <div class="shirts" id="shirts"></div>
   </div>
 </section>
@@ -385,7 +385,7 @@ club = head("iTravel Club | Luxury small-group journeys — We don't do ordinary
 
 # ---------------- EDUCATION ----------------
 education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
-                 "Learning beyond the classroom. Structured, safe international educational tours for Zimbabwean learners — 2027 calendar: Singapore, France, Italy, Germany, Spain, China, Japan, Dubai, Denmark, the UK and Taiwan.",
+                 "Learning beyond the classroom. Structured, safe international educational tours for Zimbabwean learners. 2027 calendar: Singapore, France, Italy, Germany, Spain, China, Japan, Dubai, Denmark, the UK and Taiwan.",
                  "/education/", U("1552832230-c0197dd311b5", 1200)) + header("/education/") + page_hero(
     "Global Education Tours · iTravel Club", 'Learning beyond <span class="sc" style="color:#ffb27a">the classroom.</span>',
     "We partner with schools to design safe, structured and enriching international tours that combine academics, industry exposure, cultural learning and personal growth.",
@@ -530,7 +530,7 @@ about = head("About iTravel Holidays | Travel agency in Harare, Zimbabwe",
 <section class="sec">
   <div class="wrap split">
     <div><span class="eyebrow rv">Our story</span><h2 class="rv d1" style="margin-top:14px">Travel, made <span class="sc">simple</span> and special.</h2>
-      <p class="lead rv d2" style="margin-top:16px">iTravel Holidays exists to take the stress out of travel. Our packages bundle the hard parts — flights, visas, hotels and breakfast — so all that's left is the adventure.</p>
+      <p class="lead rv d2" style="margin-top:16px">iTravel Holidays exists to take the stress out of travel. Our packages bundle the hard parts: flights, visas, hotels and breakfast - so all that's left is the adventure.</p>
       <p class="rv d3">Over the years we've helped hundreds of Zimbabwean travellers explore Dubai's skylines, Zanzibar's beaches, Thailand's islands and beyond. Today the iTravel family has grown into three ways to travel, each built around the same promise: we don't do ordinary.</p></div>
     <div class="media rv d1"><img loading="lazy" src="{U('1575999502951-4ab25b5ca889', 1200)}" alt="Turquoise water and white sand in Zanzibar"><div class="float">Zanzibar · our most-loved short escape</div></div>
   </div>

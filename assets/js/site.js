@@ -1,4 +1,4 @@
-/* iTravel Holidays — site behaviour. Built by Jaeger Media. */
+/* iTravel Holidays - site behaviour. Built by Jaeger Media. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -32,7 +32,7 @@
     addEventListener("keydown", e => { if (e.key === "Escape") document.body.classList.remove("menu-open"); });
   }
 
-  /* reveal on scroll — fades in going down, resets when scrolled back above */
+  /* reveal on scroll - fades in going down, resets when scrolled back above */
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) e.target.classList.add("in");
     else if (e.boundingClientRect.top > innerHeight) e.target.classList.remove("in");

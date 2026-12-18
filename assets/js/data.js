@@ -1,4 +1,4 @@
-/* iTravel content data — prices and dates come from iTravel's own site and 2027 flyers. */
+/* iTravel content data - prices and dates come from iTravel's own site and 2027 flyers. */
 const U = (id, w = 1200) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=72`;
 
 window.IT = {
@@ -28,10 +28,10 @@ window.IT = {
   ],
   journeys2027: [
     { month: "February", n: "01", name: "Dubai", tag: "Skylines, shopping & desert experiences", dates: "19 – 26 Feb 2027", nights: 7, img: "1512453979798-5ea266f8880c" },
-    { month: "April", n: "02", name: "Thailand", tag: "Bangkok & Phuket — city, culture & beach", dates: "14 – 21 Apr 2027", nights: 7, img: "1589394815804-964ed0be2eb5" },
+    { month: "April", n: "02", name: "Thailand", tag: "Bangkok & Phuket: city, culture & beach", dates: "14 – 21 Apr 2027", nights: 7, img: "1589394815804-964ed0be2eb5" },
     { month: "August", n: "03", name: "Zanzibar", tag: "Beaches, culture & luxury escape", dates: "05 – 12 Aug 2027", nights: 7, img: "1575999502951-4ab25b5ca889" },
     { month: "September", n: "04", name: "Bali", tag: "Island culture & luxury escape", dates: "15 – 22 Sep 2027", nights: 7, img: "1537996194471-e657df975ab4" },
-    { month: "Oct – Nov", n: "05", name: "Europe Cruise", tag: "Schengen Mediterranean cruise — Greece, Italy & Malta", dates: "25 Oct – 6 Nov 2027", nights: 12, img: "1613395877344-13d4a8e0d49e" },
+    { month: "Oct – Nov", n: "05", name: "Europe Cruise", tag: "Schengen Mediterranean cruise: Greece, Italy & Malta", dates: "25 Oct – 6 Nov 2027", nights: 12, img: "1613395877344-13d4a8e0d49e" },
     { month: "November", n: "06", name: "Japan", tag: "Tradition, culture & modern wonders", dates: "15 – 26 Nov 2027", nights: 12, img: "1526481280693-3bfa7568e0f3" },
   ],
   edu2027: [
