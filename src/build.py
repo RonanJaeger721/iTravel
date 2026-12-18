@@ -68,7 +68,7 @@ def header(path, light=False):
 <a class="skip" href="#main">Skip to content</a>
 <header class="hdr{' light' if light else ''}">
   <div class="bar">
-    <a class="brand" href="/" aria-label="iTravel Holidays home"><img class="lt" src="/assets/img/logo-mark-light.webp" alt="iTravel Holidays" width="520" height="276"><img class="dk" src="/assets/img/logo-mark.webp" alt="" width="520" height="276"></a>
+    <a class="brand" href="/" aria-label="iTravel Holidays home"><img class="lt" src="/assets/img/logo-mark-light.webp" alt="iTravel Holidays" width="560" height="301"><img class="dk" src="/assets/img/logo-mark.webp" alt="" width="560" height="301"></a>
     <nav class="nav" aria-label="Main">{links}</nav>
     <div class="cta">
       <a class="btn hide-m" href="{wa(WA_H, "Hi iTravel! I'd like help planning a trip.")}" target="_blank" rel="noopener">{SVG['wa']}Plan my trip</a>
@@ -86,7 +86,7 @@ def footer(extra_js=""):
 <footer class="ftr">
   <div class="wrap">
     <div class="top">
-      <div class="lg"><img src="/assets/img/logo-light.webp" alt="iTravel Holidays" width="520" height="376" loading="lazy">
+      <div class="lg"><img src="/assets/img/logo-light.webp" alt="iTravel Holidays" width="560" height="413" loading="lazy">
         <p>Holiday packages, luxury small-group journeys and educational tours from Harare to the world. Catch flights. Collect moments.</p>
         <div class="soc"><a href="https://www.instagram.com/itravelclub" target="_blank" rel="noopener" aria-label="Instagram">{SVG['ig']}</a><a href="https://www.facebook.com/itravelclub" target="_blank" rel="noopener" aria-label="Facebook">{SVG['fb']}</a><a href="{wa(WA_H, 'Hi iTravel!')}" target="_blank" rel="noopener" aria-label="WhatsApp">{SVG['wa']}</a></div>
       </div>
@@ -141,9 +141,7 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe — Catch flights
   <svg class="flight" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <defs><linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#6ac414" stop-opacity="0"/><stop offset=".35" stop-color="#6ac414"/><stop offset="1" stop-color="#f95701"/></linearGradient></defs>
     <path id="fp" class="trail" d="M-60 780 C 280 460, 760 230, 1330 215"/>
-    <g id="plane" opacity="0"><path d="M14 0 L-10 -11 L-5 0 L-10 11 Z M-2 -3 L-6 -22 L2 -22 L8 -3 Z M-2 3 L-6 22 L2 22 L8 3 Z" fill="#f95701" transform="scale(1.3)"/>
-      <animateMotion id="am" dur="3.2s" begin="0.5s" fill="freeze" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".2 .7 .1 1"><mpath href="#fp"/></animateMotion>
-      <set attributeName="opacity" to="1" begin="0.55s" fill="freeze"/></g>
+    <g id="plane" opacity="0"><path transform="rotate(90) scale(1.9) translate(-11.5 -12)" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></g>
   </svg>
   <div class="inner">
     <div>
@@ -236,8 +234,7 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe — Catch flights
   </div>
 </section>
 </main>
-""" + ENQ + footer("""
-<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const p=document.getElementById('plane'),a=document.getElementById('am');if(a){a.setAttribute('begin','indefinite');a.remove();}if(p){p.setAttribute('opacity','1');p.setAttribute('transform','translate(1330 215) rotate(-2)');}const t=document.querySelector('.flight .trail');if(t)t.style.strokeDashoffset=0;}</script>""")
+""" + ENQ + footer()
 
 # ---------------- HOLIDAYS ----------------
 holidays = head("Holiday Packages from Zimbabwe | iTravel Holidays",

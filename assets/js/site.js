@@ -219,7 +219,7 @@
   if (sh) {
     sh.innerHTML = IT.shirts.map(s => `
       <button class="shirt rv" data-lb="/assets/img/${s.img}.webp" aria-label="View ${s.name} T-shirt larger">
-        <div class="im"><img loading="lazy" src="/assets/img/${s.img}.webp" alt="iTravel Club ${s.name} T-shirt" width="515" height="669"></div>
+        <div class="im"><img loading="lazy" src="/assets/img/${s.img}.webp" alt="iTravel Club ${s.name} T-shirt" width="720" height="865"></div>
         <div class="t"><b>${s.name}</b><span>${s.line}</span></div></button>`).join("");
     watch();
   }
@@ -247,6 +247,21 @@
     });
     $(".x", lb).addEventListener("click", () => lb.close());
     lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+  }
+
+  /* hero flight: plane follows the logo-swoosh path */
+  const fp = $("#fp"), plane = $("#plane");
+  if (fp && plane) {
+    const len = fp.getTotalLength(), place = k => {
+      const d = Math.min(len * k, len - 0.5), a = fp.getPointAtLength(d), b2 = fp.getPointAtLength(Math.min(d + 1, len));
+      plane.setAttribute("transform", `translate(${a.x} ${a.y}) rotate(${Math.atan2(b2.y - a.y, b2.x - a.x) * 180 / Math.PI})`);
+    };
+    if (reduce) { fp.style.strokeDashoffset = 0; place(1); plane.setAttribute("opacity", 1); }
+    else {
+      const ease = x => 1 - Math.pow(1 - x, 3); let t0;
+      const step = ts => { t0 ??= ts; const k = Math.min((ts - t0) / 3200, 1); place(ease(k)); if (k < 1) requestAnimationFrame(step); };
+      setTimeout(() => { plane.setAttribute("opacity", 1); requestAnimationFrame(step); }, 500);
+    }
   }
 
   /* year */
