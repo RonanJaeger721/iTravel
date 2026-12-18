@@ -99,12 +99,13 @@ def footer(extra_js=""):
         <li><a href="mailto:info@itravel.co.zw">info@itravel.co.zw</a></li></ul></div>
     </div>
     <div class="bot"><span>© <span data-year>2026</span> iTravel Holidays. iTravel Club is a subsidiary of iTravel Holidays. All rights reserved.</span>
-      <a class="credit" href="https://wa.me/263789937251" target="_blank" rel="noopener">Website built &amp; developed by Jaeger Media</a></div>
+      <a class="credit" href="https://wa.me/263789937251" target="_blank" rel="noopener">Designed &amp; Developed by Jaeger Media &amp; Technologies (Pvt) Ltd</a></div>
   </div>
 </footer>
 <a class="fab" href="{wa(WA_H, "Hi iTravel! I'd like help planning a trip.")}" target="_blank" rel="noopener" aria-label="Chat with iTravel on WhatsApp">{SVG['wa']}</a>
 <script src="/assets/js/data.js"></script>
-<script src="/assets/js/site.js"></script>{extra_js}
+<script src="/assets/js/site.js"></script>
+<script src="/assets/js/chat.js"></script>{extra_js}
 </body>
 </html>"""
 
