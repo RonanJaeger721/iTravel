@@ -91,7 +91,8 @@ p{margin:0 0 1em}
 .hero .bg{position:absolute;inset:0;z-index:-2}
 .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.12);animation:kb 22s var(--ease) forwards}
 @keyframes kb{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(3,22,45,.55) 0%,rgba(3,22,45,.05) 32%,rgba(3,22,45,.25) 58%,rgba(3,22,45,.88) 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,22,45,.62) 0%,rgba(3,22,45,.25) 45%,rgba(3,22,45,0) 70%),linear-gradient(180deg,rgba(3,22,45,.55) 0%,rgba(3,22,45,.05) 32%,rgba(3,22,45,.25) 58%,rgba(3,22,45,.88) 100%)}
+@media (max-width:980px){.hero::after{background:linear-gradient(180deg,rgba(3,22,45,.6),rgba(3,22,45,.35) 40%,rgba(3,22,45,.9))}}
 .hero .inner{width:var(--wrap);margin:auto;padding:150px 0 46px;display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(24px,4vw,60px);align-items:end}
 .hero h1{max-width:12ch;text-shadow:0 2px 30px rgba(0,0,0,.25)}
 .hero h1 .sc{color:#ffb27a}
@@ -107,7 +108,7 @@ p{margin:0 0 1em}
 .marq{position:absolute;left:0;right:0;bottom:0;height:0}
 
 /* boarding pass */
-.pass{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border-radius:var(--r-l);padding:22px;color:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);position:relative}
+.pass{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(3,22,45,.38));border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border-radius:var(--r-l);padding:22px;color:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);position:relative}
 .pass .top{display:flex;justify-content:space-between;align-items:center;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;opacity:.9}
 .pass .route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;margin:16px 0 6px}
 .pass .code{font-family:var(--f-d);font-size:2.4rem;line-height:1;font-weight:600}

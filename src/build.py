@@ -140,7 +140,7 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe — Catch flights
   <div class="bg"><img src="{U('1573843981267-be1999ff37cd', 2000)}" srcset="{U('1573843981267-be1999ff37cd', 900)} 900w, {U('1573843981267-be1999ff37cd', 1400)} 1400w, {U('1573843981267-be1999ff37cd', 2200)} 2200w" sizes="100vw" alt="Overwater villas in the Maldives at sunrise" fetchpriority="high"></div>
   <svg class="flight" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <defs><linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#6ac414" stop-opacity="0"/><stop offset=".35" stop-color="#6ac414"/><stop offset="1" stop-color="#f95701"/></linearGradient></defs>
-    <path id="fp" class="trail" d="M-60 780 C 280 460, 760 230, 1330 215"/>
+    <path id="fp" class="trail" d="M-60 470 C 240 200, 760 100, 1250 210"/>
     <g id="plane" opacity="0"><path transform="rotate(90) scale(1.9) translate(-11.5 -12)" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></g>
   </svg>
   <div class="inner">
