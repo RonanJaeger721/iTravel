@@ -50,7 +50,7 @@
     if (pk.length) {
       const p = pk[0];
       const j = IT.journeys2027.find(j => norm(j.name).includes(p.id.slice(0, 4)) || norm(p.name).includes(norm(j.name)));
-      return { html: `<p><b>${esc(p.name)}</b>: ${p.nights ? p.nights + " nights, " : ""}from <b>${money(p.price)}</b> per person, with flights, visa and breakfast included. Lay-by available.</p>`, wa: ["holidays", `Hi iTravel! I'm interested in the ${p.name} package (from ${money(p.price)} pp). Please send me details.`], chips: ["What's included?", "Cheapest holidays", "Show me all packages"] };
+      return { html: `<p><b>${esc(p.name)}</b>: ${p.nights ? p.nights + " nights, " : ""}from <b>${money(p.price)}</b> per person, with flights, visa and breakfast included. Pay in installments available.</p>`, wa: ["holidays", `Hi iTravel! I'm interested in the ${p.name} package (from ${money(p.price)} pp). Please send me details.`], chips: ["What's included?", "Cheapest holidays", "Show me all packages"] };
     }
     // budget
     if (budget || has(q, ["cheap", "cheapest", "budget", "affordable", "under", "price", "prices", "cost", "costs", "how much"])) {
@@ -68,7 +68,7 @@
       return { html: `<p>Great picks for <b>${style.toLowerCase()}</b> trips:</p><ul>${list.slice(0, 4).map(pkgLine).join("")}</ul>`, link: [`/holidays/?style=${encodeURIComponent(style)}#packages`, `See ${style.toLowerCase()} packages`] };
     }
     if (has(q, ["pay", "payment", "payments", "deposit", "instalment", "instalments", "installment", "installments", "ecocash", "plan", "layby", "lay", "lay-by"]))
-      return { html: `<p><b>Lay-By Your Holiday.</b> Our holiday packages can be paid in easy instalments, so you can book now and pay over time before you travel.</p><p>Our consultants will set up the instalment plan with your quote.</p>`, link: ["/holidays/#layby", "How lay-by works"], wa: ["holidays", "Hi iTravel! I'd like to lay-by a holiday and pay in instalments. Please send me the options."] };
+      return { html: `<p><b>Pay in installments.</b> Our holiday packages can be paid in easy installments, so you can book now and pay over time before you travel.</p><p>Our consultants will set up the installment plan with your quote.</p>`, link: ["/holidays/#layby", "How installments work"], wa: ["holidays", "Hi iTravel! I'd like to book a holiday and pay in installments. Please send me the options."] };
     if (has(q, ["contact", "call", "phone", "number", "email", "where", "office", "location", "address", "talk", "human", "agent", "consultant", "whatsapp"]))
       return { html: `<p>Talk to the team:</p><ul><li>WhatsApp: 0720 030 199</li><li>Calls: <a href="tel:+263772547877">+263 77 254 7877</a></li><li>Facebook: <a href="https://www.facebook.com/share/1HFRSdkbss/" target="_blank" rel="noopener">iTravel Holidays</a></li><li>Email: <a href="mailto:info@itravel.co.zw">info@itravel.co.zw</a></li><li>Based in Harare, Zimbabwe</li></ul>`, wa: ["holidays", "Hi iTravel! I'd like to speak to a consultant."] };
     if (has(q, ["all", "packages", "destinations", "holidays", "holiday", "trips", "trip", "where can"]))
@@ -92,7 +92,7 @@
     </section>`;
   document.body.appendChild(root);
   const launch = root.querySelector(".ac-launch"), panel = root.querySelector(".ac-panel"), log = root.querySelector(".ac-log"), form = root.querySelector(".ac-form"), input = root.querySelector("#ac-in");
-  const START = ["Holiday packages", "Pay in instalments", "School & university tours", "Talk to us"];
+  const START = ["Holiday packages", "Pay in installments", "School & university tours", "Talk to us"];
 
   const bot = r => {
     const el = document.createElement("div"); el.className = "ac-msg bot";

@@ -91,7 +91,7 @@ def footer(extra_js=""):
         <p>Holiday packages, luxury small-group journeys and educational tours from Harare to the world. Catch flights. Collect moments.</p>
         <div class="soc"><a href="https://www.facebook.com/share/1HFRSdkbss/" target="_blank" rel="noopener" aria-label="iTravel Holidays on Facebook">{SVG['fb']}</a><a href="{wa(WA_H, 'Hi iTravel!')}" target="_blank" rel="noopener" aria-label="WhatsApp">{SVG['wa']}</a></div>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="/holidays/">Holiday packages</a></li><li><a href="/holidays/#layby">Lay-By Your Holiday</a></li><li><a href="/corporate/">Corporate Retreats</a></li><li><a href="/club/">iTravel Club</a></li><li><a href="/education/">iTravel Education</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="/holidays/">Holiday packages</a></li><li><a href="/holidays/#layby">Pay in Installments</a></li><li><a href="/corporate/">Corporate Retreats</a></li><li><a href="/club/">iTravel Club</a></li><li><a href="/education/">iTravel Education</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li></ul></div>
       <div><h4>Popular</h4><ul><li><a href="/holidays/?dest=dubai#packages">Dubai</a></li><li><a href="/holidays/?dest=zanzibar#packages">Zanzibar</a></li><li><a href="/holidays/?dest=thailand#packages">Thailand</a></li><li><a href="/holidays/?dest=capetown#packages">Cape Town</a></li><li><a href="/holidays/?dest=doha-maldives#packages">Doha &amp; Maldives</a></li></ul></div>
       <div><h4>Talk to us</h4><ul>
         <li>Harare, Zimbabwe</li>
@@ -173,10 +173,10 @@ home = head("iTravel Holidays | Catch flights. Collect moments.",
     <div class="head"><div class="l"><span class="eyebrow rv">What we do</span><h2 class="rv d1">Four ways to <span class="sc">see the world.</span></h2></div>
       <p class="lead rv d2" style="max-width:40ch">For individuals, families, groups, schools, universities and organisations, we bring the details together so you can focus on the experience.</p></div>
     <div class="ways">
-      <a class="way on rv" href="/holidays/"><img loading="lazy" src="{U('1573843981267-be1999ff37cd', 1200)}" alt="Overwater villas in the Maldives"><span class="n">01</span><span class="tag">16 destinations · lay-by available</span><h3>Luxury Holidays</h3><div class="more"><p>Exceptional holiday packages, luxury escapes, beach breaks, safaris and bespoke getaways across the world.</p><span class="btn">See packages {SVG['arrow']}</span></div></a>
-      <a class="way rv d1" href="/club/"><img loading="lazy" src="{U('1729490322330-fcf63a03df7e', 1200)}" alt="Friends on a yacht at sea"><span class="n">02</span><span class="tag">2027 Journey Collection</span><h3>iTravel Club</h3><div class="more"><p>Exclusive small-group journeys for curious travellers seeking extraordinary destinations, meaningful connections and experiences beyond the ordinary.</p><span class="btn">Meet the Club {SVG['arrow']}</span></div></a>
-      <a class="way rv d2" href="/education/"><img loading="lazy" src="{U('1552832230-c0197dd311b5', 1200)}" alt="The Colosseum in Rome"><span class="n">03</span><span class="tag">Schools · universities · institutions</span><h3>Global Educational Tours</h3><div class="more"><p>Transformative international learning experiences, cultural exchanges and educational adventures for schools and institutions worldwide.</p><span class="btn">iTravel Education {SVG['arrow']}</span></div></a>
-      <a class="way rv d3" href="/corporate/"><img loading="lazy" src="{U('1550096141-7263640aa48c', 1200)}" alt="A team gathered on a lawn at a coastal resort"><span class="n">04</span><span class="tag">Teams · executives · incentives</span><h3>Corporate Retreats</h3><div class="more"><p>Curated corporate escapes, executive retreats, incentive travel and team experiences designed to inspire, connect and recharge.</p><span class="btn">iTravel Corporate {SVG['arrow']}</span></div></a>
+      <a class="way on rv" href="/holidays/"><img loading="lazy" src="{U('1573843981267-be1999ff37cd', 1200)}" alt="Overwater villas in the Maldives"><span class="n">01</span><span class="tag">16 destinations · pay in installments</span><h3>Luxury Holidays</h3><div class="more"><p>Exceptional holiday packages, luxury escapes, beach breaks, safaris and bespoke getaways across the world.</p></div><span class="btn">See packages {SVG['arrow']}</span></a>
+      <a class="way rv d1" href="/club/"><img loading="lazy" src="{U('1729490322330-fcf63a03df7e', 1200)}" alt="Friends on a yacht at sea"><span class="n">02</span><span class="tag">2027 Journey Collection</span><h3>iTravel Club</h3><div class="more"><p>Exclusive small-group journeys for curious travellers seeking extraordinary destinations, meaningful connections and experiences beyond the ordinary.</p></div><span class="btn">See packages {SVG['arrow']}</span></a>
+      <a class="way rv d2" href="/education/"><img loading="lazy" src="{U('1552832230-c0197dd311b5', 1200)}" alt="The Colosseum in Rome"><span class="n">03</span><span class="tag">Schools · universities · institutions</span><h3>Global Educational Tours</h3><div class="more"><p>Transformative international learning experiences, cultural exchanges and educational adventures for schools and institutions worldwide.</p></div><span class="btn">See packages {SVG['arrow']}</span></a>
+      <a class="way rv d3" href="/corporate/"><img loading="lazy" src="{U('1550096141-7263640aa48c', 1200)}" alt="A team gathered on a lawn at a coastal resort"><span class="n">04</span><span class="tag">Teams · executives · incentives</span><h3>Corporate Retreats</h3><div class="more"><p>Curated corporate escapes, executive retreats, incentive travel and team experiences designed to inspire, connect and recharge.</p></div><span class="btn">See packages {SVG['arrow']}</span></a>
     </div>
   </div>
 </section>
@@ -186,7 +186,7 @@ home = head("iTravel Holidays | Catch flights. Collect moments.",
     <div class="head"><div class="l"><span class="eyebrow rv">Popular packages</span><h2 class="rv d1">Flights, visa &amp; breakfast, <span class="sc">sorted.</span></h2></div>
       <div class="rail-ctl rv d2"><button data-rail="prev" aria-label="Previous packages">{SVG['left']}</button><button data-rail="next" aria-label="Next packages">{SVG['right']}</button></div></div>
     <div class="rail" id="rail" aria-label="Featured holiday packages"></div>
-    <p style="margin-top:28px;display:flex;gap:28px;flex-wrap:wrap" class="rv"><a class="link" href="/holidays/#layby">Lay-by your holiday: pay in easy instalments</a><a class="link" href="/corporate/">Corporate Retreats</a><a class="link" href="/holidays/">See all 16 packages {SVG['arrow'].replace('<svg','<svg width="16" height="16"')}</a></p>
+    <p style="margin-top:28px;display:flex;gap:28px;flex-wrap:wrap" class="rv"><a class="link" href="/holidays/#layby">Pay in installments: book now, pay over time</a><a class="link" href="/corporate/">Corporate Retreats</a><a class="link" href="/holidays/">See all 16 packages {SVG['arrow'].replace('<svg','<svg width="16" height="16"')}</a></p>
   </div>
 </section>
 
@@ -240,10 +240,10 @@ home = head("iTravel Holidays | Catch flights. Collect moments.",
 
 # ---------------- HOLIDAYS ----------------
 holidays = head("Holiday Packages | iTravel Holidays",
-                "16 holiday packages from Harare with flights, visa and breakfast included, payable in easy instalments. Dubai, Zanzibar, Thailand, Bali, Mauritius, Cape Town, Japan, Egypt and more - prices per person.",
+                "16 holiday packages from Harare with flights, visa and breakfast included, payable in easy installments. Dubai, Zanzibar, Thailand, Bali, Mauritius, Cape Town, Japan, Egypt and more - prices per person.",
                 "/holidays/", U("1512453979798-5ea266f8880c", 1200)) + header("/holidays/") + page_hero(
     "Flights · Visa · Breakfast included", 'Holiday <span class="sc" style="color:#ffb27a">packages</span>',
-    "Sixteen handpicked escapes, priced per person with return flights, visa and breakfast included. Filter by region or style, enquire in one tap, and lay-by your holiday in easy instalments.",
+    "Sixteen handpicked escapes, priced per person with return flights, visa and breakfast included. Filter by region or style, enquire in one tap, and pay for your holiday in easy installments.",
     U("1589394815804-964ed0be2eb5", 2000), "Holidays", "Longtail boat in turquoise water, Phi Phi, Thailand") + f"""
 <main id="main">
 <section class="sec" id="packages" style="padding-top:40px">
@@ -261,17 +261,17 @@ holidays = head("Holiday Packages | iTravel Holidays",
 </section>
 <section class="sec navy" id="layby">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Lay-By Your Holiday</span><h2 class="rv d1">Book it now. <span class="sc">Pay in easy instalments.</span></h2>
-      <p class="lead rv d2">Every holiday package can be paid off in instalments before you travel, so your dream trip fits your budget instead of waiting for it.</p></div>
-      <a class="btn rv d2" href="{wa(WA_H, "Hi iTravel! I'd like to lay-by a holiday and pay in instalments. Please send me the options.")}" target="_blank" rel="noopener">{SVG['wa']}Lay-by my holiday</a></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">Pay in Installments</span><h2 class="rv d1">Book it now. <span class="sc">Pay in easy installments.</span></h2>
+      <p class="lead rv d2">Every holiday package can be paid off in installments before you travel, so your dream trip fits your budget instead of waiting for it.</p></div>
+      <a class="btn rv d2" href="{wa(WA_H, "Hi iTravel! I'd like to book a holiday and pay in installments. Please send me the options.")}" target="_blank" rel="noopener">{SVG['wa']}Pay in installments</a></div>
     <div class="steps">
       <div class="rv"><b>Choose your trip</b><span>Pick any package, or ask us to tailor one.</span></div>
       <div class="rv d1"><b>Secure your spot</b><span>Confirm your booking with the first payment.</span></div>
-      <div class="rv d2"><b>Pay as you go</b><span>Spread the balance in easy instalments.</span></div>
+      <div class="rv d2"><b>Pay as you go</b><span>Spread the balance in easy installments.</span></div>
       <div class="rv d3"><b>Pack your bags</b><span>Settle in full before departure and fly.</span></div>
       <div class="rv d4"><b>Collect moments</b><span>Travel stress-free with nothing left to pay.</span></div>
     </div>
-    <p class="rv" style="margin-top:22px;color:rgba(255,255,255,.7);font-size:.9rem">Instalment amounts and dates are agreed with our consultants when you book.</p>
+    <p class="rv" style="margin-top:22px;color:rgba(255,255,255,.7);font-size:.9rem">Installment amounts and dates are agreed with our consultants when you book.</p>
   </div>
 </section>
 
@@ -494,7 +494,7 @@ education = head("iTravel Education | Global Educational Tours for Schools, Univ
   <div class="wrap split rev">
     <div><span class="eyebrow rv">Student safety &amp; welfare</span><h2 class="rv d1" style="margin-top:14px">Student welfare is <span class="sc">central to everything.</span></h2>
       <ul class="ticks rv d2"><li>Age-appropriate activities &amp; accommodation</li><li>Responsible supervision (teachers &amp; accompanying adults)</li><li>Travel insurance &amp; emergency procedures</li><li>Parent/guardian consent &amp; pre-departure briefings</li><li>Clear travel, behavioural &amp; safeguarding guidelines</li><li>Medical &amp; dietary information coordination</li><li>Vetted international partners, experienced tour leaders and 24/7 on-tour support</li></ul>
-      <div class="fin rv d3"><b>Financial arrangements</b><p>We provide customised quotations based on your school's destination, number of students and adults, travel duration, accommodation and activities, and meals, insurance and applicable fees.</p><p>Where supplier conditions permit, structured instalment payment arrangements may be offered to make planning easier for families.</p></div></div>
+      <div class="fin rv d3"><b>Financial arrangements</b><p>We provide customised quotations based on your school's destination, number of students and adults, travel duration, accommodation and activities, and meals, insurance and applicable fees.</p><p>Where supplier conditions permit, structured installment payment arrangements may be offered to make planning easier for families.</p></div></div>
     <div class="media rv d1"><img loading="lazy" src="{U('1533929736458-ca588d08c8be', 1200)}" alt="Tower Bridge, London"><div class="float">United Kingdom · universities, academic exposure &amp; history</div></div>
   </div>
 </section>

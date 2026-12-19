@@ -50,7 +50,7 @@
         <h3>${p.name}</h3>
         <p class="bl">${p.blurb}</p>
         <div class="inc"><span>${ICON.plane}Flights</span><span>${ICON.doc}Visa</span><span>${ICON.cup}Breakfast</span></div>
-        <div class="lay">Lay-by available · pay in easy instalments</div>
+        <div class="lay">Pay in easy installments available</div>
         <div class="ft"><div class="pr"><small>From, per person</small><b>${money(p.price)}</b></div>
         <button class="btn navy" data-enquire="${p.id}">Enquire</button></div>
       </div>

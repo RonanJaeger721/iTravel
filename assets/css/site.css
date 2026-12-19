@@ -546,3 +546,4 @@ section{position:relative}
 @media (max-width:1240px){.nav,.hdr .cta .hide-m{display:none}.burger{display:grid}}
 .nav a{padding:10px 12px;font-size:.9rem}
 .hero h1{max-width:15ch}
+.way>.btn{align-self:flex-start;margin-top:16px;white-space:nowrap}
