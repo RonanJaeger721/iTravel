@@ -3,7 +3,7 @@ const U = (id, w = 1200) => `https://images.unsplash.com/photo-${id}?auto=format
 
 window.IT = {
   wa: {
-    holidays: "263772547877",   // +263 77 254 7877 (iTravel Holidays)
+    holidays: "263720030199",   // 0720 030 199 (iTravel WhatsApp business line)
     club: "263720030199",       // 0720 030 199 (iTravel Club & Education)
   },
   email: "info@itravel.co.zw",

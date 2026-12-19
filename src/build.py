@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 MONTH_OPTS = '<option value="">Flexible</option>' + "".join(f"<option>{m} 2027</option>" for m in MONTHS) + "<option>2028 or later</option>"
 U = lambda i, w=1600: f"https://images.unsplash.com/photo-{i}?auto=format&fit=crop&w={w}&q=72"
-WA_H = "263772547877"
+WA_H = "263720030199"
 WA_C = "263720030199"
 SITE = "https://itravel.co.zw"
 
@@ -89,14 +89,14 @@ def footer(extra_js=""):
     <div class="top">
       <div class="lg"><img src="/assets/img/logo-light.webp" alt="iTravel Holidays" width="560" height="413" loading="lazy">
         <p>Holiday packages, luxury small-group journeys and educational tours from Harare to the world. Catch flights. Collect moments.</p>
-        <div class="soc"><a href="https://www.instagram.com/itravelclub" target="_blank" rel="noopener" aria-label="Instagram">{SVG['ig']}</a><a href="https://www.facebook.com/itravelclub" target="_blank" rel="noopener" aria-label="Facebook">{SVG['fb']}</a><a href="{wa(WA_H, 'Hi iTravel!')}" target="_blank" rel="noopener" aria-label="WhatsApp">{SVG['wa']}</a></div>
+        <div class="soc"><a href="https://www.facebook.com/share/1HFRSdkbss/" target="_blank" rel="noopener" aria-label="iTravel Holidays on Facebook">{SVG['fb']}</a><a href="{wa(WA_H, 'Hi iTravel!')}" target="_blank" rel="noopener" aria-label="WhatsApp">{SVG['wa']}</a></div>
       </div>
       <div><h4>Explore</h4><ul><li><a href="/holidays/">Holiday packages</a></li><li><a href="/holidays/#layby">Lay-By Your Holiday</a></li><li><a href="/corporate/">Corporate Retreats</a></li><li><a href="/club/">iTravel Club</a></li><li><a href="/education/">iTravel Education</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li></ul></div>
       <div><h4>Popular</h4><ul><li><a href="/holidays/?dest=dubai#packages">Dubai</a></li><li><a href="/holidays/?dest=zanzibar#packages">Zanzibar</a></li><li><a href="/holidays/?dest=thailand#packages">Thailand</a></li><li><a href="/holidays/?dest=capetown#packages">Cape Town</a></li><li><a href="/holidays/?dest=doha-maldives#packages">Doha &amp; Maldives</a></li></ul></div>
       <div><h4>Talk to us</h4><ul>
         <li>Harare, Zimbabwe</li>
-        <li><a href="tel:+263772547877">Holidays: +263 77 254 7877</a></li>
-        <li><a href="{wa(WA_C, 'Hi iTravel Club!')}" target="_blank" rel="noopener">Club &amp; Education: 0720 030 199</a></li>
+        <li><a href="{wa(WA_H, 'Hi iTravel!')}" target="_blank" rel="noopener">WhatsApp: 0720 030 199</a></li>
+        <li><a href="tel:+263772547877">Calls: +263 77 254 7877</a></li>
         <li><a href="mailto:info@itravel.co.zw">info@itravel.co.zw</a></li></ul></div>
     </div>
     <div class="bot"><span>© <span data-year>2026</span> iTravel Holidays. iTravel Club is a subsidiary of iTravel Holidays. All rights reserved.</span>
@@ -647,7 +647,7 @@ corporate = head("iTravel Corporate | Corporate Retreats, Incentive Travel & Exe
 
 # ---------------- CONTACT ----------------
 contact = head("Contact iTravel Holidays | Harare, Zimbabwe",
-               "Talk to iTravel Holidays in Harare. WhatsApp +263 77 254 7877 for holidays, 0720 030 199 for iTravel Club and Education Tours, or email info@itravel.co.zw.",
+               "Talk to iTravel Holidays in Harare. WhatsApp 0720 030 199 or call +263 77 254 7877 Tours, or email info@itravel.co.zw.",
                "/contact/", U("1553697388-94e804e2f0f6", 1200)) + header("/contact/", light=True) + f"""
 <main id="main">
 <section class="sec" style="padding-top:150px">
@@ -656,8 +656,7 @@ contact = head("Contact iTravel Holidays | Harare, Zimbabwe",
       <p class="lead rv d2" style="margin-top:16px">The fastest way to reach us is WhatsApp. Share your destination, dates and number of travellers and we'll come back with options.</p></div></div>
     <div class="cgrid">
       <div class="clist">
-        <a class="rv" href="{wa(WA_H, "Hi iTravel! I'd like help planning a trip.")}" target="_blank" rel="noopener"><span class="ic wa">{SVG['wa']}</span><span><small>Holidays · WhatsApp</small><b>+263 77 254 7877</b></span></a>
-        <a class="rv d1" href="{wa(WA_C, "Hi iTravel Club!")}" target="_blank" rel="noopener"><span class="ic o">{SVG['wa']}</span><span><small>iTravel Club &amp; Education Tours · WhatsApp</small><b>0720 030 199</b></span></a>
+        <a class="rv" href="{wa(WA_H, "Hi iTravel! I'd like help planning a trip.")}" target="_blank" rel="noopener"><span class="ic wa">{SVG['wa']}</span><span><small>WhatsApp business line</small><b>0720 030 199</b></span></a>
         <a class="rv d2" href="tel:+263772547877"><span class="ic">{SVG['phone']}</span><span><small>Call us</small><b>+263 77 254 7877</b></span></a>
         <a class="rv d2" href="mailto:info@itravel.co.zw"><span class="ic">{SVG['mail']}</span><span><small>Email</small><b>info@itravel.co.zw</b></span></a>
         <div class="rv d3"><span class="ic">{SVG['pin']}</span><span><small>Based in</small><b>Harare, Zimbabwe</b></span></div>
