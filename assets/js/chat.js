@@ -18,9 +18,9 @@
     const budget = (q.match(/\$?\s?(\d[\d,]{2,})/) || [])[1];
     // greetings
     if (/^\s*(hi|hello|hey|good (morning|afternoon|evening)|mhoro|makadii|sawubona)\b/.test(norm(raw)) && raw.length < 30)
-      return { html: `<p>Hi! 👋 I'm the iTravel assistant. Ask me about holiday packages and prices, the iTravel Club 2027 journeys, or Global Education Tours for schools.</p>`, chips: ["Show me all packages", "Cheapest holidays", "iTravel Club journeys", "Education tours for schools"] };
+      return { html: `<p>Hi! 👋 I'm the iTravel assistant. Ask me about holiday packages and prices, the iTravel Club 2027 journeys, or Global Education Tours for schools.</p>`, chips: ["Show me all packages", "Cheapest holidays", "iTravel Club journeys", "Education tours for schools & universities"] };
     // education tours
-    if (has(q, ["school", "schools", "student", "students", "education", "educational", "learners", "learner", "university", "stem", "teacher", "excursion"])) {
+    if (has(q, ["school", "schools", "university", "universities", "student", "students", "education", "educational", "learners", "learner", "university", "stem", "teacher", "excursion"])) {
       const c = IT.edu.find(c => q.includes(norm(c.country).split(",")[0].trim().split(" ")[0]));
       if (c) return { html: `<p><b>${esc(c.country)}</b><br>${esc(c.theme)}.</p><ul>${c.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p>Travel dates are arranged around each school's calendar, and pricing is quoted per school.</p>`, wa: ["club", `Hi iTravel Club! I'd like a quote for an educational tour to ${c.country} for our school.`], chips: ["How do education tours work?", "Partnership options", "Is it safe?"] };
       if (has(q, ["safe", "safety", "supervised", "insurance"]))
@@ -33,7 +33,7 @@
     }
     // corporate
     if (has(q, ["corporate", "retreat", "retreats", "team", "teams", "company", "staff", "offsite", "conference", "incentive", "teambuilding"]))
-      return { html: `<p><b>Corporate Retreats</b> by iTravel: team getaways, leadership retreats, staff incentive trips and conference travel, planned end to end.</p><p>We handle flights, venues, accommodation and activities, tailored to your group size, goals and budget.</p>`, link: ["/holidays/#corporate", "Corporate Retreats"], wa: ["holidays", "Hi iTravel! I'd like to plan a corporate retreat for our team."] };
+      return { html: `<p><b>Corporate Retreats</b> by iTravel: team getaways, leadership retreats, staff incentive trips and conference travel, planned end to end.</p><p>We handle flights, venues, accommodation and activities, tailored to your group size, goals and budget.</p>`, link: ["/corporate/", "iTravel Corporate"], wa: ["holidays", "Hi iTravel! I'd like to plan a corporate retreat for our team."] };
     // club
     if (has(q, ["club", "join", "member", "membership", "group", "groups", "journey", "journeys", "cruise", "2027", "merch", "shirt", "shirts", "tshirt", "t shirt"])) {
       if (has(q, ["merch", "shirt", "shirts", "tshirt", "t shirt"]))
@@ -73,7 +73,7 @@
       return { html: `<p>Talk to the team:</p><ul><li>Holidays: <a href="tel:+263772547877">+263 77 254 7877</a> (WhatsApp)</li><li>iTravel Club & Education: 0720 030 199 (WhatsApp)</li><li>Email: <a href="mailto:info@itravel.co.zw">info@itravel.co.zw</a></li><li>Based in Harare, Zimbabwe</li></ul>`, wa: ["holidays", "Hi iTravel! I'd like to speak to a consultant."] };
     if (has(q, ["all", "packages", "destinations", "holidays", "holiday", "trips", "trip", "where can"]))
       return { html: `<p>We have ${IT.packages.length} holiday packages:</p><ul>${IT.packages.map(pkgLine).join("")}</ul>${NOTE}`, link: ["/holidays/", "Browse packages"] };
-    return { html: `<p>I'm not sure about that one, but our team can help. You can also ask me about a destination (like "Zanzibar"), a budget (like "under $2000"), the iTravel Club or school tours.</p>`, wa: ["holidays", `Hi iTravel! I have a question: ${raw}`], chips: ["Show me all packages", "Cheapest holidays", "iTravel Club journeys", "Education tours for schools"] };
+    return { html: `<p>I'm not sure about that one, but our team can help. You can also ask me about a destination (like "Zanzibar"), a budget (like "under $2000"), the iTravel Club or school tours.</p>`, wa: ["holidays", `Hi iTravel! I have a question: ${raw}`], chips: ["Show me all packages", "Cheapest holidays", "iTravel Club journeys", "Education tours for schools & universities"] };
   }
 
   /* UI */
@@ -92,7 +92,7 @@
     </section>`;
   document.body.appendChild(root);
   const launch = root.querySelector(".ac-launch"), panel = root.querySelector(".ac-panel"), log = root.querySelector(".ac-log"), form = root.querySelector(".ac-form"), input = root.querySelector("#ac-in");
-  const START = ["Show me all packages", "Cheapest holidays", "Pay in instalments", "Corporate retreats", "iTravel Club journeys", "Education tours for schools", "Talk to a consultant"];
+  const START = ["Show me all packages", "Cheapest holidays", "Pay in instalments", "Corporate retreats", "iTravel Club journeys", "Education tours for schools & universities", "Talk to a consultant"];
 
   const bot = r => {
     const el = document.createElement("div"); el.className = "ac-msg bot";

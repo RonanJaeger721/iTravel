@@ -41,7 +41,7 @@ SVG = {
  "trophy": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/></svg>',
 }
 
-NAV = [("/", "Home"), ("/holidays/", "Holidays"), ("/club/", "iTravel Club"), ("/education/", "Education Tours"), ("/about/", "About"), ("/contact/", "Contact")]
+NAV = [("/", "Home"), ("/holidays/", "iTravel Holidays"), ("/club/", "iTravel Club"), ("/education/", "iTravel Education"), ("/corporate/", "iTravel Corporate"), ("/about/", "About"), ("/contact/", "Contact")]
 
 def head(title, desc, path, og_img):
     return f"""<!doctype html>
@@ -91,7 +91,7 @@ def footer(extra_js=""):
         <p>Holiday packages, luxury small-group journeys and educational tours from Harare to the world. Catch flights. Collect moments.</p>
         <div class="soc"><a href="https://www.instagram.com/itravelclub" target="_blank" rel="noopener" aria-label="Instagram">{SVG['ig']}</a><a href="https://www.facebook.com/itravelclub" target="_blank" rel="noopener" aria-label="Facebook">{SVG['fb']}</a><a href="{wa(WA_H, 'Hi iTravel!')}" target="_blank" rel="noopener" aria-label="WhatsApp">{SVG['wa']}</a></div>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="/holidays/">Holiday packages</a></li><li><a href="/holidays/#layby">Lay-By Your Holiday</a></li><li><a href="/holidays/#corporate">Corporate Retreats</a></li><li><a href="/club/">iTravel Club</a></li><li><a href="/education/">Global Education Tours</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="/holidays/">Holiday packages</a></li><li><a href="/holidays/#layby">Lay-By Your Holiday</a></li><li><a href="/corporate/">Corporate Retreats</a></li><li><a href="/club/">iTravel Club</a></li><li><a href="/education/">iTravel Education</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li></ul></div>
       <div><h4>Popular</h4><ul><li><a href="/holidays/?dest=dubai#packages">Dubai</a></li><li><a href="/holidays/?dest=zanzibar#packages">Zanzibar</a></li><li><a href="/holidays/?dest=thailand#packages">Thailand</a></li><li><a href="/holidays/?dest=capetown#packages">Cape Town</a></li><li><a href="/holidays/?dest=doha-maldives#packages">Doha &amp; Maldives</a></li></ul></div>
       <div><h4>Talk to us</h4><ul>
         <li>Harare, Zimbabwe</li>
@@ -134,7 +134,7 @@ def page_hero(eyebrow, h1, lead, img, crumb, alt=""):
 # ---------------- HOME ----------------
 STYLES = ["Beach & island", "City break", "Family", "Couples", "Culture"]
 style_opts = "".join(f"<option>{s}</option>" for s in STYLES)
-home = head("iTravel Holidays | Holiday packages from Zimbabwe | Catch flights. Collect moments.",
+home = head("iTravel Holidays | Catch flights. Collect moments.",
             "Holiday packages from Harare with flights, visas and breakfast included: Dubai, Zanzibar, Thailand, Mauritius and more. Plus iTravel Club luxury small-group journeys and Global Education Tours for schools.",
             "/", U("1573843981267-be1999ff37cd", 1200)) + header("/") + f"""
 <main id="main">
@@ -147,9 +147,8 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe | Catch flights. 
   </svg>
   <div class="inner">
     <div>
-      <span class="eyebrow w rv">iTravel Holidays · Harare, Zimbabwe</span>
-      <h1 class="rv d1" style="margin-top:18px">Catch flights. <span class="sc">Collect moments.</span></h1>
-      <p class="sub rv d2">Handpicked holiday packages with flights, visas and breakfast sorted. Plus luxury small-group journeys with the iTravel Club, and educational tours for Zimbabwean schools.</p>
+      <h1 class="rv d1">Catch flights. <span class="sc">Collect moments.</span></h1>
+      <p class="sub rv d2">Discover a world of extraordinary possibilities with iTravel Holidays. From bespoke luxury holiday packages to exclusive small-group journeys by iTravel Club, transformative global educational tours and thoughtfully curated corporate retreats, we bring the world closer through exceptional travel experiences designed to inspire, connect and create lasting memories.</p>
       <div class="acts rv d3"><a class="btn" href="/holidays/">Browse packages {SVG['arrow']}</a><a class="btn glass" href="/club/">Join the iTravel Club</a></div>
     </div>
     <form class="pass rv d2" id="finder" aria-label="Find a holiday">
@@ -171,12 +170,13 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe | Catch flights. 
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Three ways to travel</span><h2 class="rv d1">One team. <span class="sc">Every kind</span> of trip.</h2></div>
-      <p class="lead rv d2" style="max-width:40ch">Whether it's a family getaway, a curated journey with like-minded travellers, or your students' first trip abroad, we plan it end to end.</p></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">What we do</span><h2 class="rv d1">Four ways to <span class="sc">see the world.</span></h2></div>
+      <p class="lead rv d2" style="max-width:40ch">For individuals, families, groups, schools, universities and organisations, we bring the details together so you can focus on the experience.</p></div>
     <div class="ways">
-      <a class="way on rv" href="/holidays/"><img loading="lazy" src="{U('1512453979798-5ea266f8880c', 1200)}" alt="Dubai skyline at dusk"><span class="n">01</span><span class="tag">16 destinations · from US$1,200</span><h3>Holiday Packages</h3><div class="more"><p>Ready-made escapes with flights, visa, hotel and breakfast. Dubai, Zanzibar, Mauritius, Thailand and more.</p><span class="btn">See packages {SVG['arrow']}</span></div></a>
-      <a class="way rv d1" href="/club/"><img loading="lazy" src="{U('1613395877344-13d4a8e0d49e', 1200)}" alt="Santorini blue domes over the Aegean"><span class="n">02</span><span class="tag">2027 Journey Collection</span><h3>iTravel Club</h3><div class="more"><p>A travel lifestyle club for people who crave more. Luxury small-group journeys, curated dates, lasting connections.</p><span class="btn">Meet the Club {SVG['arrow']}</span></div></a>
-      <a class="way rv d2" href="/education/"><img loading="lazy" src="{U('1552832230-c0197dd311b5', 1200)}" alt="The Colosseum in Rome"><span class="n">03</span><span class="tag">For schools · your dates</span><h3>Global Education Tours</h3><div class="more"><p>Learning beyond the classroom. Structured, safe international tours for Zimbabwean learners and students.</p><span class="btn">For schools {SVG['arrow']}</span></div></a>
+      <a class="way on rv" href="/holidays/"><img loading="lazy" src="{U('1573843981267-be1999ff37cd', 1200)}" alt="Overwater villas in the Maldives"><span class="n">01</span><span class="tag">16 destinations · lay-by available</span><h3>Luxury Holidays</h3><div class="more"><p>Exceptional holiday packages, luxury escapes, beach breaks, safaris and bespoke getaways across the world.</p><span class="btn">See packages {SVG['arrow']}</span></div></a>
+      <a class="way rv d1" href="/club/"><img loading="lazy" src="{U('1729490322330-fcf63a03df7e', 1200)}" alt="Friends on a yacht at sea"><span class="n">02</span><span class="tag">2027 Journey Collection</span><h3>iTravel Club</h3><div class="more"><p>Exclusive small-group journeys for curious travellers seeking extraordinary destinations, meaningful connections and experiences beyond the ordinary.</p><span class="btn">Meet the Club {SVG['arrow']}</span></div></a>
+      <a class="way rv d2" href="/education/"><img loading="lazy" src="{U('1552832230-c0197dd311b5', 1200)}" alt="The Colosseum in Rome"><span class="n">03</span><span class="tag">Schools · universities · institutions</span><h3>Global Educational Tours</h3><div class="more"><p>Transformative international learning experiences, cultural exchanges and educational adventures for schools and institutions worldwide.</p><span class="btn">iTravel Education {SVG['arrow']}</span></div></a>
+      <a class="way rv d3" href="/corporate/"><img loading="lazy" src="{U('1550096141-7263640aa48c', 1200)}" alt="A team gathered on a lawn at a coastal resort"><span class="n">04</span><span class="tag">Teams · executives · incentives</span><h3>Corporate Retreats</h3><div class="more"><p>Curated corporate escapes, executive retreats, incentive travel and team experiences designed to inspire, connect and recharge.</p><span class="btn">iTravel Corporate {SVG['arrow']}</span></div></a>
     </div>
   </div>
 </section>
@@ -186,7 +186,7 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe | Catch flights. 
     <div class="head"><div class="l"><span class="eyebrow rv">Popular packages</span><h2 class="rv d1">Flights, visa &amp; breakfast, <span class="sc">sorted.</span></h2></div>
       <div class="rail-ctl rv d2"><button data-rail="prev" aria-label="Previous packages">{SVG['left']}</button><button data-rail="next" aria-label="Next packages">{SVG['right']}</button></div></div>
     <div class="rail" id="rail" aria-label="Featured holiday packages"></div>
-    <p style="margin-top:28px;display:flex;gap:28px;flex-wrap:wrap" class="rv"><a class="link" href="/holidays/#layby">Lay-by your holiday: pay in easy instalments</a><a class="link" href="/holidays/#corporate">Corporate Retreats</a><a class="link" href="/holidays/">See all 16 packages {SVG['arrow'].replace('<svg','<svg width="16" height="16"')}</a></p>
+    <p style="margin-top:28px;display:flex;gap:28px;flex-wrap:wrap" class="rv"><a class="link" href="/holidays/#layby">Lay-by your holiday: pay in easy instalments</a><a class="link" href="/corporate/">Corporate Retreats</a><a class="link" href="/holidays/">See all 16 packages {SVG['arrow'].replace('<svg','<svg width="16" height="16"')}</a></p>
   </div>
 </section>
 
@@ -239,8 +239,8 @@ home = head("iTravel Holidays | Holiday packages from Zimbabwe | Catch flights. 
 """ + ENQ + footer()
 
 # ---------------- HOLIDAYS ----------------
-holidays = head("Holiday Packages from Zimbabwe | iTravel Holidays",
-                "16 holiday packages from Harare with flights, visa and breakfast included, payable in easy instalments, plus corporate retreats. Dubai, Zanzibar, Thailand, Bali, Mauritius, Cape Town, Japan, Egypt and more - prices per person.",
+holidays = head("Holiday Packages | iTravel Holidays",
+                "16 holiday packages from Harare with flights, visa and breakfast included, payable in easy instalments. Dubai, Zanzibar, Thailand, Bali, Mauritius, Cape Town, Japan, Egypt and more - prices per person.",
                 "/holidays/", U("1512453979798-5ea266f8880c", 1200)) + header("/holidays/") + page_hero(
     "Flights · Visa · Breakfast included", 'Holiday <span class="sc" style="color:#ffb27a">packages</span>',
     "Sixteen handpicked escapes, priced per person with return flights, visa and breakfast included. Filter by region or style, enquire in one tap, and lay-by your holiday in easy instalments.",
@@ -272,16 +272,6 @@ holidays = head("Holiday Packages from Zimbabwe | iTravel Holidays",
       <div class="rv d4"><b>Collect moments</b><span>Travel stress-free with nothing left to pay.</span></div>
     </div>
     <p class="rv" style="margin-top:22px;color:rgba(255,255,255,.7);font-size:.9rem">Instalment amounts and dates are agreed with our consultants when you book.</p>
-  </div>
-</section>
-
-<section class="sec" id="corporate">
-  <div class="wrap split">
-    <div class="media rv"><img loading="lazy" src="{U('1550096141-7263640aa48c', 1200)}" alt="A team gathered on a lawn at a coastal resort"><div class="float">Team getaways · Leadership retreats · Incentive trips</div></div>
-    <div><span class="eyebrow rv">Corporate Retreats</span><h2 class="rv d1" style="margin-top:14px">Take your team <span class="sc">somewhere new.</span></h2>
-      <p class="lead rv d2" style="margin-top:16px">Retreats that reward, reset and reconnect your people. We plan the whole trip around your group, goals and budget.</p>
-      <ul class="ticks rv d3"><li>Team-building and leadership retreats</li><li>Staff incentive and reward trips</li><li>Conference and event travel</li><li>Flights, venues, accommodation and activities in one plan</li></ul>
-      <a class="btn navy rv d3" href="{wa(WA_H, "Hi iTravel! I'd like to plan a corporate retreat for our team.")}" target="_blank" rel="noopener">{SVG['wa']}Plan a corporate retreat</a></div>
   </div>
 </section>
 
@@ -410,19 +400,19 @@ club = head("iTravel Club | Luxury small-group journeys | We don't do ordinary",
 </main>""" + LB + footer()
 
 # ---------------- EDUCATION ----------------
-education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
-                 "Learning beyond the classroom. Structured, safe international educational tours for Zimbabwean learners. Destinations include Singapore, France, Italy, Germany, Spain, China, Japan, Dubai, Denmark, the UK and Taiwan.",
+education = head("iTravel Education | Global Educational Tours for Schools, Universities & Institutions",
+                 "Learning beyond the classroom. Structured, safe international educational tours for schools, universities and institutions. Destinations include Singapore, France, Italy, Germany, Spain, China, Japan, Dubai, Denmark, the UK and Taiwan.",
                  "/education/", U("1552832230-c0197dd311b5", 1200)) + header("/education/") + page_hero(
-    "Global Education Tours · iTravel Club", 'Learning beyond <span class="sc" style="color:#ffb27a">the classroom.</span>',
-    "We partner with schools to design safe, structured and enriching international tours that combine academics, industry exposure, cultural learning and personal growth.",
+    "iTravel Education · Global Educational Tours", 'Learning beyond <span class="sc" style="color:#ffb27a">the classroom.</span>',
+    "We partner with schools, universities and institutions to design safe, structured and enriching international tours that combine academics, industry exposure, cultural learning and personal growth.",
     U("1539635278303-d4002c07eae3", 2000), "Education Tours", "Students exploring abroad together") + f"""
 <main id="main">
 <section class="sec">
   <div class="wrap split">
-    <div><span class="eyebrow rv">Executive summary</span><h2 class="rv d1" style="margin-top:14px">Connecting Zimbabwean learners <span class="sc">with the world.</span></h2>
+    <div><span class="eyebrow rv">Executive summary</span><h2 class="rv d1" style="margin-top:14px">Connecting learners <span class="sc">with the world.</span></h2>
       <p class="lead rv d2" style="margin-top:16px">iTravel Club, the travel lifestyle division of iTravel Holidays, runs Global Education Tours: an international educational travel programme where students experience international education, explore industries, visit universities, take part in cultural exchanges and discover global innovation.</p>
       <div class="vm rv d3">
-        <div><b>Our vision</b><p>To become a trusted educational travel partner for schools and institutions across Zimbabwe, connecting young learners to international opportunities through purposeful travel.</p></div>
+        <div><b>Our vision</b><p>To become a trusted educational travel partner for schools, universities and institutions, connecting young learners to international opportunities through purposeful travel.</p></div>
         <div><b>Our mission</b><p>To expand educational opportunities beyond the classroom and develop confident, independent and globally aware young people.</p></div>
       </div></div>
     <div class="media rv d1"><img loading="lazy" src="{U('1560969184-10fe8719e047', 1200)}" alt="Brandenburg Gate, Berlin"><div class="float">Germany · Innovation, science &amp; industry</div></div>
@@ -432,7 +422,7 @@ education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
 <section class="sec sand">
   <div class="wrap">
     <div class="head"><div class="l"><span class="eyebrow rv">Destinations</span><h2 class="rv d1">Learning <span class="sc">beyond borders.</span></h2>
-      <p class="lead rv d2">International educational experiences that inspire, educate and open global opportunities for Zimbabwean students. Travel dates are planned around each school's calendar, and customised destinations are available based on your school's objectives and budget.</p></div></div>
+      <p class="lead rv d2">International educational experiences that inspire, educate and open global opportunities for students. Travel dates are planned around each school's calendar, and customised destinations are available based on your school's objectives and budget.</p></div></div>
     <div class="cal" id="cal"></div>
   </div>
 </section>
@@ -522,8 +512,8 @@ education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
         <button data-lb="/assets/img/edu_brochure.webp" aria-label="Global Education Tours brochure"><img loading="lazy" src="/assets/img/edu_brochure.webp" alt="Global Education Tours brochure"></button>
         <button data-lb="/assets/img/flyer_edu_tours.webp" aria-label="Global Educational Tours flyer"><img loading="lazy" src="/assets/img/flyer_edu_tours.webp" alt="Global Educational Tours flyer"></button>
       </div></div>
-    <form class="card form rv d1" data-wa-form="club" data-intro="Hi iTravel Club! Our school would like to discuss Global Education Tours." novalidate>
-      <div class="fl"><label for="s-school">School / institution</label><input id="s-school" name="school" data-label="School" required data-msg="Please add your school's name."><div class="err"></div></div>
+    <form class="card form rv d1" data-wa-form="club" data-intro="Hi iTravel Club! We would like to discuss iTravel Education tours for our school or university." novalidate>
+      <div class="fl"><label for="s-school">School, university or institution</label><input id="s-school" name="school" data-label="School" required data-msg="Please add your school's name."><div class="err"></div></div>
       <div class="row">
         <div class="fl"><label for="s-name">Contact person</label><input id="s-name" name="contact" data-label="Contact" required autocomplete="name" data-msg="Please add a contact name."><div class="err"></div></div>
         <div class="fl"><label for="s-role">Role</label><input id="s-role" name="role" data-label="Role" placeholder="e.g. Head, Deputy, Teacher"></div>
@@ -547,42 +537,48 @@ education = head("Global Education Tours for Zimbabwean Schools | iTravel Club",
 </main>""" + LB + footer()
 
 # ---------------- ABOUT ----------------
-about = head("About iTravel Holidays | Travel agency in Harare, Zimbabwe",
-             "iTravel Holidays is a Harare travel company crafting holiday packages, the iTravel Club for luxury small-group journeys, and Global Education Tours for schools.",
+about = head("About iTravel Holidays | More Than Travel. A World of Experiences.",
+             "iTravel Holidays is a travel and experiences company curating luxury holidays, iTravel Club small-group journeys, global educational tours and corporate retreats.",
              "/about/", U("1565444007614-6b38c78224df", 1200)) + header("/about/") + page_hero(
-    "Catch flights. Collect moments.", 'Your trusted partner for <span class="sc" style="color:#ffb27a">unforgettable</span> travel.',
-    "From Harare to the world. We specialise in tailor-made holidays that turn travel dreams into reality, and we've been doing it for over a decade.",
+    "About iTravel Holidays", 'More than travel. <span class="sc" style="color:#ffb27a">A world of experiences.</span>',
+    "At iTravel Holidays, we believe travel is more than reaching a destination. It is about discovering new worlds, embracing different cultures, creating meaningful connections and collecting moments that last a lifetime.",
     U("1565444007614-6b38c78224df", 2000), "About", "View of clouds at sunset from an aeroplane window") + f"""
 <main id="main">
 <section class="sec">
   <div class="wrap split">
-    <div><span class="eyebrow rv">Our story</span><h2 class="rv d1" style="margin-top:14px">Travel, made <span class="sc">simple</span> and special.</h2>
-      <p class="lead rv d2" style="margin-top:16px">iTravel Holidays exists to take the stress out of travel. Our packages bundle the hard parts: flights, visas, hotels and breakfast - so all that's left is the adventure.</p>
-      <p class="rv d3">Over the years we've helped hundreds of Zimbabwean travellers explore Dubai's skylines, Zanzibar's beaches, Thailand's islands and beyond. Today the iTravel family has grown into three ways to travel, each built around the same promise: we don't do ordinary.</p></div>
-    <div class="media rv d1"><img loading="lazy" src="{U('1575999502951-4ab25b5ca889', 1200)}" alt="Turquoise water and white sand in Zanzibar"><div class="float">Zanzibar · our most-loved short escape</div></div>
+    <div><span class="eyebrow rv">Who we are</span><h2 class="rv d1" style="margin-top:14px">Journeys for those who want to <span class="sc">explore differently.</span></h2>
+      <p class="lead rv d2" style="margin-top:16px">We are a travel and experiences company passionate about curating exceptional journeys for individuals, families, groups, schools and organisations around the world.</p>
+      <p class="rv d3">From handpicked luxury holidays and bespoke getaways to exclusive small-group adventures through iTravel Club, our experiences are thoughtfully designed for those who want to explore the world differently.</p>
+      <p class="rv d3">Beyond leisure travel, we create opportunities for learning and connection through international educational tours, cultural experiences and professionally curated corporate retreats.</p>
+      <p class="rv d3">Our approach is built around thoughtful planning, personalised experiences and a commitment to making every journey memorable. Whether it is a relaxing escape, an extraordinary adventure, an educational discovery or a corporate getaway, we bring the details together so you can focus on what matters most: the experience.</p>
+      <p class="rv d3" style="font-family:var(--f-d);font-style:italic;font-size:1.3rem;color:var(--navy)">We are here to open doors to the world, one remarkable journey at a time.</p></div>
+    <div class="media rv d1"><img loading="lazy" src="{U('1575999502951-4ab25b5ca889', 1200)}" alt="Turquoise water and white sand in Zanzibar"><div class="float">Catch flights. Collect moments.</div></div>
   </div>
 </section>
 <section class="sec sand">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">The iTravel family</span><h2 class="rv d1">Three brands. <span class="sc">One promise.</span></h2></div></div>
-    <div class="models">
-      <a class="model rv" href="/holidays/"><span class="k">iTravel Holidays</span><h3>Holiday packages</h3><p>Ready-made escapes to 16 destinations, priced per person with flights, visa and breakfast included.</p><span class="link" style="margin-top:auto;align-self:flex-start">Browse packages</span></a>
-      <a class="model hl rv d1" href="/club/"><span class="k">iTravel Club</span><h3>Luxury small groups</h3><p>A travel lifestyle community for people who crave more, with curated journeys and lasting connections.</p><span class="link" style="margin-top:auto;align-self:flex-start;color:#fff">Meet the Club</span></a>
-      <a class="model rv d2" href="/education/"><span class="k">Global Education Tours</span><h3>For schools</h3><p>Structured, safe international learning journeys for Zimbabwean learners and students.</p><span class="link" style="margin-top:auto;align-self:flex-start">Partner with us</span></a>
+    <div class="vmv">
+      <div class="rv"><img loading="lazy" src="{U('1573843981267-be1999ff37cd', 700)}" alt="Overwater villas at sunrise"><b>Our Vision</b><p>To inspire a world of travellers to explore, discover and experience more.</p></div>
+      <div class="rv d1"><img loading="lazy" src="{U('1729490322330-fcf63a03df7e', 700)}" alt="Travellers sharing a moment at sea"><b>Our Mission</b><p>To curate exceptional, accessible and meaningful travel experiences around the world.</p></div>
+      <div class="rv d2"><img loading="lazy" src="{U('1552832230-c0197dd311b5', 700)}" alt="The Colosseum in Rome"><b>Our Values</b><p>Excellence, discovery, personal connection, integrity and unforgettable experiences.</p></div>
     </div>
+  </div>
+</section>
+<section class="sec navy">
+  <div class="wrap" style="text-align:center;max-width:860px">
+    <span class="eyebrow rv" style="justify-content:center">Our philosophy</span>
+    <h2 class="rv d1" style="margin-top:16px">We don't just plan trips. <span class="sc">We create experiences,</span> inspire discovery and turn destinations into lasting memories.</h2>
+    <p class="rv d2" style="margin-top:22px;color:rgba(255,255,255,.75);font-weight:600">iTravel Holidays | Catch Flights. Collect Moments.</p>
   </div>
 </section>
 <section class="sec">
   <div class="wrap">
-    <div class="why">
-      <div class="rv"><div class="ic">{SVG['shield']}</div><h3>Safety first</h3><p>Every package is built with vetted partners and high safety standards.</p></div>
-      <div class="rv d1"><div class="ic">{SVG['clock']}</div><h3>24/7 support</h3><p>Real people, around the clock, before and during your trip.</p></div>
-      <div class="rv d2"><div class="ic">{SVG['tag']}</div><h3>Best price guarantee</h3><p>Competitive pricing without compromising your experience.</p></div>
-      <div class="rv d3"><div class="ic">{SVG['heart']}</div><h3>Passion for travel</h3><p>Every destination is handpicked by travel enthusiasts.</p></div>
-    </div>
-    <div class="stats">
-      <div class="rv"><b>500+</b><span>Happy travellers</span></div><div class="rv d1"><b>16</b><span>Packaged destinations</span></div>
-      <div class="rv d2"><b>10+</b><span>Years of experience</span></div><div class="rv d3"><b>5★</b><span>Average traveller rating</span></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">The iTravel family</span><h2 class="rv d1">Four brands. <span class="sc">One promise.</span></h2></div></div>
+    <div class="models four">
+      <a class="model rv" href="/holidays/"><span class="k">iTravel Holidays</span><h3>Luxury holidays</h3><p>Luxury holidays and bespoke travel experiences.</p><span class="link" style="margin-top:auto;align-self:flex-start">Browse packages</span></a>
+      <a class="model hl rv d1" href="/club/"><span class="k">iTravel Club</span><h3>Small-group journeys</h3><p>Exclusive small-group journeys and curated experiences.</p><span class="link" style="margin-top:auto;align-self:flex-start;color:#fff">Meet the Club</span></a>
+      <a class="model rv d2" href="/education/"><span class="k">iTravel Education</span><h3>Educational tours</h3><p>Global educational tours and cultural exchanges.</p><span class="link" style="margin-top:auto;align-self:flex-start">Partner with us</span></a>
+      <a class="model rv d3" href="/corporate/"><span class="k">iTravel Corporate</span><h3>Corporate retreats</h3><p>Corporate retreats, incentive travel and executive experiences.</p><span class="link" style="margin-top:auto;align-self:flex-start">Plan a retreat</span></a>
     </div>
   </div>
 </section>
@@ -591,6 +587,61 @@ about = head("About iTravel Holidays | Travel agency in Harare, Zimbabwe",
     <span class="eyebrow w">Let's go somewhere</span><h2 style="margin-top:16px">Your next story <span class="sc" style="color:#ffb27a">starts here.</span></h2>
     <p>Browse our packages or tell us what you have in mind.</p>
     <div class="acts"><a class="btn" href="/holidays/">Browse packages {SVG['arrow']}</a><a class="btn glass" href="/contact/">Contact us</a></div></div></div>
+</section>
+</main>""" + footer()
+
+# ---------------- CORPORATE ----------------
+corporate = head("iTravel Corporate | Corporate Retreats, Incentive Travel & Executive Experiences",
+                 "Curated corporate escapes, executive retreats, incentive travel and team experiences designed to inspire, connect and recharge.",
+                 "/corporate/", U("1550096141-7263640aa48c", 1200)) + header("/corporate/") + page_hero(
+    "iTravel Corporate", 'Retreats that <span class="sc" style="color:#ffb27a">inspire, connect and recharge.</span>',
+    "Curated corporate escapes, executive retreats, incentive travel and team experiences, planned end to end around your people, goals and budget.",
+    U("1550096141-7263640aa48c", 2000), "iTravel Corporate", "A team gathered on a lawn at a coastal resort") + f"""
+<main id="main">
+<section class="sec" id="corporate">
+  <div class="wrap split">
+    <div class="media rv"><img loading="lazy" src="{U('1550096141-7263640aa48c', 1200)}" alt="A team gathered on a lawn at a coastal resort"><div class="float">Team getaways · Leadership retreats · Incentive trips</div></div>
+    <div><span class="eyebrow rv">Corporate Retreats</span><h2 class="rv d1" style="margin-top:14px">Take your team <span class="sc">somewhere new.</span></h2>
+      <p class="lead rv d2" style="margin-top:16px">Retreats that reward, reset and reconnect your people. We plan the whole trip around your group, goals and budget.</p>
+      <ul class="ticks rv d3"><li>Team-building and leadership retreats</li><li>Staff incentive and reward trips</li><li>Conference and event travel</li><li>Flights, venues, accommodation and activities in one plan</li></ul>
+      <a class="btn navy rv d3" href="{wa(WA_H, "Hi iTravel! I'd like to plan a corporate retreat for our team.")}" target="_blank" rel="noopener">{SVG['wa']}Plan a corporate retreat</a></div>
+  </div>
+</section>
+<section class="sec sand">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">What we plan</span><h2 class="rv d1">Built around <span class="sc">your team.</span></h2></div></div>
+    <div class="tiles">
+      <div class="tile rv"><div class="ic">{SVG['users']}</div><div><b>Team retreats</b><span>Team-building escapes that bring people closer and recharge energy.</span></div></div>
+      <div class="tile rv d1"><div class="ic">{SVG['trophy']}</div><div><b>Incentive travel</b><span>Reward top performers with trips they will talk about for years.</span></div></div>
+      <div class="tile rv d2"><div class="ic">{SVG['chart']}</div><div><b>Executive retreats</b><span>Focused leadership getaways for strategy, planning and connection.</span></div></div>
+      <div class="tile rv"><div class="ic">{SVG['globe']}</div><div><b>Conference travel</b><span>Flights, accommodation and logistics for events abroad.</span></div></div>
+      <div class="tile rv d1"><div class="ic">{SVG['landmark']}</div><div><b>Venues &amp; stays</b><span>Handpicked venues and premium accommodation.</span></div></div>
+      <div class="tile rv d2"><div class="ic">{SVG['heart']}</div><div><b>Experiences</b><span>Activities, dining and culture that make the trip memorable.</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="enquire">
+  <div class="wrap split">
+    <div><span class="eyebrow rv">Plan a retreat</span><h2 class="rv d1" style="margin-top:14px">Tell us about <span class="sc">your group.</span></h2>
+      <p class="lead rv d2" style="margin-top:16px">Share a few details and our team will come back with destination ideas and a tailored quote.</p></div>
+    <form class="card form rv d1" data-wa-form="holidays" data-intro="Hi iTravel Corporate! We'd like to plan a corporate retreat." novalidate>
+      <div class="row">
+        <div class="fl"><label for="k-co">Company / organisation</label><input id="k-co" name="company" data-label="Company" required autocomplete="organization" data-msg="Please add your company name."><div class="err"></div></div>
+        <div class="fl"><label for="k-name">Contact person</label><input id="k-name" name="contact" data-label="Contact" required autocomplete="name" data-msg="Please add a contact name."><div class="err"></div></div>
+      </div>
+      <div class="row">
+        <div class="fl"><label for="k-phone">Phone / WhatsApp</label><input id="k-phone" name="phone" data-label="Phone" type="tel" required autocomplete="tel" data-msg="Please add a valid number."><div class="err"></div></div>
+        <div class="fl"><label for="k-size">Group size</label><select id="k-size" name="size" data-label="Group size"><option>Under 10</option><option>10–25</option><option>26–50</option><option>50+</option></select></div>
+      </div>
+      <div class="row">
+        <div class="fl"><label for="k-type">Type of trip</label><select id="k-type" name="type" data-label="Type"><option>Team retreat</option><option>Executive retreat</option><option>Incentive travel</option><option>Conference travel</option><option>Not sure yet</option></select></div>
+        <div class="fl"><label for="k-when">When</label><select id="k-when" name="when" data-label="When">{MONTH_OPTS}</select></div>
+      </div>
+      <div class="fl"><label for="k-note">Anything else? <span class="hint">(optional)</span></label><textarea id="k-note" name="note" data-label="Notes" placeholder="Destination ideas, budget, goals…"></textarea></div>
+      <div class="acts"><button class="btn wa" type="submit">{SVG['wa']}Send on WhatsApp</button><span class="hint">Opens WhatsApp with your details filled in.</span></div>
+      <p class="sent hint" hidden>WhatsApp opened in a new tab. Press send there to reach our team.</p>
+    </form>
+  </div>
 </section>
 </main>""" + footer()
 
@@ -634,7 +685,7 @@ contact = head("Contact iTravel Holidays | Harare, Zimbabwe",
 </section>
 </main>""" + footer()
 
-pages = {"index.html": home, "holidays/index.html": holidays, "club/index.html": club, "education/index.html": education, "about/index.html": about, "contact/index.html": contact}
+pages = {"corporate/index.html": corporate, "index.html": home, "holidays/index.html": holidays, "club/index.html": club, "education/index.html": education, "about/index.html": about, "contact/index.html": contact}
 for p, html in pages.items():
     out = ROOT / p; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="utf-8")
 
@@ -644,7 +695,7 @@ nf = head("Page not found | iTravel Holidays", "This page has moved.", "/404", U
 (ROOT / "404.html").write_text(nf, encoding="utf-8")
 
 # sitemap + robots
-urls = ["/", "/holidays/", "/club/", "/education/", "/about/", "/contact/"]
+urls = ["/", "/holidays/", "/club/", "/education/", "/corporate/", "/about/", "/contact/"]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{u}</loc></url>" for u in urls) + "</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 print("built", len(pages) + 1, "pages")
