@@ -532,3 +532,4 @@ section{position:relative}
 .flyers.docs button{aspect-ratio:3/2.4}
 .flyers.docs button:nth-child(n+4){aspect-ratio:3/3.4}
 .lb img{max-width:92vw}
+.pk .lay{font-size:.78rem;font-weight:700;color:var(--green-2)}

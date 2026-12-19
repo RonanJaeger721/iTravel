@@ -21,16 +21,19 @@
       return { html: `<p>Hi! 👋 I'm the iTravel assistant. Ask me about holiday packages and prices, the iTravel Club 2027 journeys, or Global Education Tours for schools.</p>`, chips: ["Show me all packages", "Cheapest holidays", "iTravel Club journeys", "Education tours for schools"] };
     // education tours
     if (has(q, ["school", "schools", "student", "students", "education", "educational", "learners", "learner", "university", "stem", "teacher", "excursion"])) {
-      const c = IT.edu2027.find(c => q.includes(norm(c.country).split(",")[0].trim().split(" ")[0]));
-      if (c) return { html: `<p><b>${esc(c.country)}, ${esc(c.month)}</b><br>${esc(c.theme)}.</p><ul>${c.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p>Pricing is quoted per school, based on student numbers, duration and activities.</p>`, wa: ["club", `Hi iTravel Club! I'd like a quote for an educational tour to ${c.country} (${c.month}).`], chips: ["How do education tours work?", "Partnership options", "Is it safe?"] };
+      const c = IT.edu.find(c => q.includes(norm(c.country).split(",")[0].trim().split(" ")[0]));
+      if (c) return { html: `<p><b>${esc(c.country)}</b><br>${esc(c.theme)}.</p><ul>${c.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p>Travel dates are arranged around each school's calendar, and pricing is quoted per school.</p>`, wa: ["club", `Hi iTravel Club! I'd like a quote for an educational tour to ${c.country} for our school.`], chips: ["How do education tours work?", "Partnership options", "Is it safe?"] };
       if (has(q, ["safe", "safety", "supervised", "insurance"]))
-        return { html: `<p>Student welfare comes first:</p><ul><li>Vetted international partners and venues</li><li>Experienced tour leaders plus school supervision</li><li>Comprehensive travel insurance</li><li>24/7 on-tour support</li><li>Parent consent and pre-departure briefings</li></ul>`, chips: ["2027 tour calendar", "Partnership options"], link: ["/education/#partner", "Plan a school tour"] };
+        return { html: `<p>Student welfare comes first:</p><ul><li>Vetted international partners and venues</li><li>Experienced tour leaders plus school supervision</li><li>Comprehensive travel insurance</li><li>24/7 on-tour support</li><li>Parent consent and pre-departure briefings</li></ul>`, chips: ["Education destinations", "Partnership options"], link: ["/education/#partner", "Plan a school tour"] };
       if (has(q, ["partnership", "partner", "options", "model", "models"]))
-        return { html: `<p>Three ways schools can work with us:</p><ul><li><b>Dedicated school tour</b>: built only for your school</li><li><b>Collaborative departures</b>: join a shared tour on our 2027 calendar</li><li><b>Annual global learning plan</b>: a multi-year partnership</li></ul>`, link: ["/education/#partner", "Send a school enquiry"], chips: ["2027 tour calendar", "Is it safe?"] };
+        return { html: `<p>Three ways schools can work with us:</p><ul><li><b>Dedicated school tour</b>: built only for your school</li><li><b>Collaborative departures</b>: join a shared tour on our 2027 calendar</li><li><b>Annual global learning plan</b>: a multi-year partnership</li></ul>`, link: ["/education/#partner", "Send a school enquiry"], chips: ["Education destinations", "Is it safe?"] };
       if (has(q, ["how", "work", "works", "process", "steps"]))
-        return { html: `<p>Five steps: <b>plan together</b> → <b>customise the programme</b> → <b>prepare & onboard</b> students → <b>travel & experience</b> → <b>reflect & showcase</b> back at school.</p>`, link: ["/education/", "See Education Tours"], chips: ["2027 tour calendar", "Partnership options"] };
-      return { html: `<p><b>2027 Global Education Tour calendar</b></p><ul>${IT.edu2027.map(c => `<li><b>${esc(c.month)}</b>: ${esc(c.country)} · ${esc(c.theme)}</li>`).join("")}</ul><p>Quotes are per school.</p>`, link: ["/education/#partner", "Plan a school tour"], chips: ["How do education tours work?", "Is it safe?", "Partnership options"] };
+        return { html: `<p>Five steps: <b>plan together</b> → <b>customise the programme</b> → <b>prepare & onboard</b> students → <b>travel & experience</b> → <b>reflect & showcase</b> back at school.</p>`, link: ["/education/", "See Education Tours"], chips: ["Education destinations", "Partnership options"] };
+      return { html: `<p><b>Global Education Tour destinations</b></p><ul>${IT.edu.map(c => `<li><b>${esc(c.country)}</b>: ${esc(c.theme)}</li>`).join("")}</ul><p>We work with each school's own dates. Custom destinations are available, and quotes are per school.</p>`, link: ["/education/#partner", "Plan a school tour"], chips: ["How do education tours work?", "Is it safe?", "Partnership options"] };
     }
+    // corporate
+    if (has(q, ["corporate", "retreat", "retreats", "team", "teams", "company", "staff", "offsite", "conference", "incentive", "teambuilding"]))
+      return { html: `<p><b>Corporate Retreats</b> by iTravel: team getaways, leadership retreats, staff incentive trips and conference travel, planned end to end.</p><p>We handle flights, venues, accommodation and activities, tailored to your group size, goals and budget.</p>`, link: ["/holidays/#corporate", "Corporate Retreats"], wa: ["holidays", "Hi iTravel! I'd like to plan a corporate retreat for our team."] };
     // club
     if (has(q, ["club", "join", "member", "membership", "group", "groups", "journey", "journeys", "cruise", "2027", "merch", "shirt", "shirts", "tshirt", "t shirt"])) {
       if (has(q, ["merch", "shirt", "shirts", "tshirt", "t shirt"]))
@@ -64,8 +67,8 @@
       const list = IT.packages.filter(p => p.styles.includes(style));
       return { html: `<p>Great picks for <b>${style.toLowerCase()}</b> trips:</p><ul>${list.slice(0, 6).map(pkgLine).join("")}</ul>${NOTE}`, link: [`/holidays/?style=${encodeURIComponent(style)}#packages`, `See ${style.toLowerCase()} packages`] };
     }
-    if (has(q, ["pay", "payment", "payments", "deposit", "instalment", "instalments", "installment", "installments", "ecocash", "plan"]))
-      return { html: `<p>Payment terms depend on the package and travel dates. Our consultants will confirm the deposit and payment schedule with your quote.</p>`, wa: ["holidays", "Hi iTravel! I'd like to know the payment options for a holiday package."] };
+    if (has(q, ["pay", "payment", "payments", "deposit", "instalment", "instalments", "installment", "installments", "ecocash", "plan", "layby", "lay", "lay-by"]))
+      return { html: `<p><b>Lay-By Your Holiday.</b> Our holiday packages can be paid in easy instalments, so you can book now and pay over time before you travel.</p><p>Our consultants will set up the instalment plan with your quote.</p>`, link: ["/holidays/#layby", "How lay-by works"], wa: ["holidays", "Hi iTravel! I'd like to lay-by a holiday and pay in instalments. Please send me the options."] };
     if (has(q, ["contact", "call", "phone", "number", "email", "where", "office", "location", "address", "talk", "human", "agent", "consultant", "whatsapp"]))
       return { html: `<p>Talk to the team:</p><ul><li>Holidays: <a href="tel:+263772547877">+263 77 254 7877</a> (WhatsApp)</li><li>iTravel Club & Education: 0720 030 199 (WhatsApp)</li><li>Email: <a href="mailto:info@itravel.co.zw">info@itravel.co.zw</a></li><li>Based in Harare, Zimbabwe</li></ul>`, wa: ["holidays", "Hi iTravel! I'd like to speak to a consultant."] };
     if (has(q, ["all", "packages", "destinations", "holidays", "holiday", "trips", "trip", "where can"]))
@@ -89,7 +92,7 @@
     </section>`;
   document.body.appendChild(root);
   const launch = root.querySelector(".ac-launch"), panel = root.querySelector(".ac-panel"), log = root.querySelector(".ac-log"), form = root.querySelector(".ac-form"), input = root.querySelector("#ac-in");
-  const START = ["Show me all packages", "Cheapest holidays", "iTravel Club journeys", "Education tours for schools", "What's included?", "Talk to a consultant"];
+  const START = ["Show me all packages", "Cheapest holidays", "Pay in instalments", "Corporate retreats", "iTravel Club journeys", "Education tours for schools", "Talk to a consultant"];
 
   const bot = r => {
     const el = document.createElement("div"); el.className = "ac-msg bot";

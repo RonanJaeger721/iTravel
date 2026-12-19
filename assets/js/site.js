@@ -50,6 +50,7 @@
         <h3>${p.name}</h3>
         <p class="bl">${p.blurb}</p>
         <div class="inc"><span>${ICON.plane}Flights</span><span>${ICON.doc}Visa</span><span>${ICON.cup}Breakfast</span></div>
+        <div class="lay">Lay-by available · pay in easy instalments</div>
         <div class="ft"><div class="pr"><small>From, per person</small><b>${money(p.price)}</b></div>
         <button class="btn navy" data-enquire="${p.id}">Enquire</button></div>
       </div>
@@ -227,9 +228,8 @@
   /* education calendar */
   const cal = $("#cal");
   if (cal) {
-    cal.innerHTML = IT.edu2027.map(c => `
+    cal.innerHTML = IT.edu.map(c => `
       <div class="ro rv">
-        <div class="mo">${c.month}</div>
         <div class="th"><img loading="lazy" src="${IT.U(c.img, 400)}" alt="${c.country}"></div>
         <div><h3>${c.country}</h3><div class="tm">${c.theme}</div><ul>${c.points.map(p => `<li>${p}</li>`).join("")}</ul></div>
         <a class="link ask" href="#partner" data-dest="${c.country}">Plan this tour ${ICON.arrow.replace("<svg", '<svg width="16" height="16"')}</a>
