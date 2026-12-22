@@ -591,59 +591,124 @@ about = head("About iTravel Holidays | More Than Travel. A World of Experiences.
 </main>""" + footer()
 
 # ---------------- CORPORATE ----------------
-corporate = head("iTravel Corporate | Corporate Retreats, Incentive Travel & Executive Experiences",
-                 "Curated corporate escapes, executive retreats, incentive travel and team experiences designed to inspire, connect and recharge.",
-                 "/corporate/", U("1550096141-7263640aa48c", 1200)) + header("/corporate/") + page_hero(
-    "iTravel Corporate", 'Retreats that <span class="sc" style="color:#ffb27a">inspire, connect and recharge.</span>',
-    "Curated corporate escapes, executive retreats, incentive travel and team experiences, planned end to end around your people, goals and budget.",
-    U("1550096141-7263640aa48c", 2000), "iTravel Corporate", "A team gathered on a lawn at a coastal resort") + f"""
+import re as _re
+_CJ = (ROOT / "assets/js/corp.js").read_text(encoding="utf-8")
+_cats = [("executive","Executive Escapes","Leadership retreats, strategic planning and executive networking.","1573167507387-6b4b98cb7c13","People in a meeting around a boardroom table"),
+         ("team","Team Recharge","Team building, collaboration, adventure and employee engagement.","1775123465209-68d1af71060d","Two people kayaking on a calm lake"),
+         ("reward","Reward Journeys","Incentive travel, employee recognition and corporate celebrations.","1513415277900-a62401e19be4","Turquoise lagoon in Mauritius"),
+         ("summit","Vision Summits","Conferences, annual planning and organisational gatherings.","1606836591695-4d58a73eba1e","Delegates seated at a conference"),
+         ("mindful","Mindful Escapes","Wellness, relaxation and rejuvenation.","1759825413471-bb6053963209","Resort pool with lounge chairs"),
+         ("global","Global Perspectives","International business exposure, professional networking and educational journeys.","1508964942454-1a56651d54ac","Supertrees at Gardens by the Bay, Singapore")]
+_dests = ["Victoria Falls, Zimbabwe","Chobe, Botswana","Cape Town, South Africa","Lake Malawi, Malawi","Bazaruto Archipelago, Mozambique","Namibia","Dubai, United Arab Emirates","Singapore","Tokyo & Kyoto, Japan","Zanzibar, Tanzania","Okavango Delta, Botswana","Mauritius","Kuala Lumpur, Malaysia","Bangkok, Thailand"]
+_pkgs = [m for m in _re.findall(r'name: "([^"]+)", dest:', _CJ)]
+_opt = lambda xs: "".join(f"<option>{x}</option>" for x in xs)
+_services = [("landmark","Accommodation arrangements","Lodges, resorts and hotels matched to your group and objectives."),
+             ("plane","Flight and transport coordination","Flights, transfers and ground transport planned as one."),
+             ("heart","Dining and group catering","Welcome dinners, group meals and celebration evenings."),
+             ("users","Meeting and conference facilities","Private meeting rooms and venues with refreshments."),
+             ("globe","Curated destination experiences","Excursions and activities chosen around your people."),
+             ("shield","Dedicated group coordination","One team handling the details before and during travel.")]
+corporate = head("iTravel Corporate | Corporate Retreats & Experiences, Beyond the Boardroom",
+                 "Corporate retreats, executive escapes, team-building, incentive travel and international business journeys from iTravel Corporate. Victoria Falls, Chobe, Cape Town, Dubai, Singapore and more. Tailor-made pricing.",
+                 "/corporate/", U("1533094602577-198d3beab8ea", 1200)) + header("/corporate/") + page_hero(
+    "iTravel Corporate", 'Corporate Retreats &amp; Experiences. <span class="sc" style="color:#ffb27a">Beyond the Boardroom.</span>',
+    "Bring your people together through extraordinary journeys. From executive escapes and team-building retreats to incentive travel and international business discovery, iTravel Corporate curates meaningful experiences designed around your people, purpose and ambitions.",
+    U("1533094602577-198d3beab8ea", 2000), "iTravel Corporate", "Victoria Falls, Zimbabwe") + f"""
 <main id="main">
-<section class="sec" id="corporate">
-  <div class="wrap split">
-    <div class="media rv"><img loading="lazy" src="{U('1550096141-7263640aa48c', 1200)}" alt="A team gathered on a lawn at a coastal resort"><div class="float">Team getaways · Leadership retreats · Incentive trips</div></div>
-    <div><span class="eyebrow rv">Corporate Retreats</span><h2 class="rv d1" style="margin-top:14px">Take your team <span class="sc">somewhere new.</span></h2>
-      <p class="lead rv d2" style="margin-top:16px">Retreats that reward, reset and reconnect your people. We plan the whole trip around your group, goals and budget.</p>
-      <ul class="ticks rv d3"><li>Team-building and leadership retreats</li><li>Staff incentive and reward trips</li><li>Conference and event travel</li><li>Flights, venues, accommodation and activities in one plan</li></ul>
-      <a class="btn navy rv d3" href="{wa(WA_H, "Hi iTravel! I'd like to plan a corporate retreat for our team.")}" target="_blank" rel="noopener">{SVG['wa']}Plan a corporate retreat</a></div>
+<section class="sec" id="corporate" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">Retreat collections</span><h2 class="rv d1">Six ways to <span class="sc">bring your people together.</span></h2></div>
+      <div class="r rv d2" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#proposal">Request a Corporate Proposal</a><a class="btn ghost" href="#retreats" style="color:var(--navy)">Explore Our Retreats</a></div></div>
+    <div class="ccats">
+      {"".join(f'<button class="ccat rv d{i%3}" type="button" data-cat="{c}"><img loading="lazy" src="{U(img, 900)}" alt="{alt}" width="900" height="640"><span><b>{n}</b><small>{d}</small><em>View retreats {SVG["arrow"]}</em></span></button>' for i,(c,n,d,img,alt) in enumerate(_cats))}
+    </div>
+  </div>
+</section>
+<section class="sec sand" id="featured">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">Featured retreats</span><h2 class="rv d1">Destinations that <span class="sc">move teams.</span></h2></div>
+      <p class="lead rv d2" style="max-width:40ch">Tailor-made pricing. Request a Corporate Proposal and we will shape any retreat around your group, objectives and budget.</p></div>
+    <div class="pgrid" id="cfeat"></div>
+  </div>
+</section>
+<section class="sec" id="retreats">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">Explore all retreats</span><h2 class="rv d1">Every retreat, <span class="sc">one place.</span></h2></div></div>
+    <div class="filters" role="search">
+      <div class="chips" role="group" aria-label="Retreat category"><button class="chip" data-c="" aria-pressed="true">All retreats</button>{"".join(f'<button class="chip" data-c="{c}" aria-pressed="false">{n}</button>' for c,n,*_ in _cats)}</div>
+      <label class="sr" for="c-reg">Region</label><select id="c-reg"><option value="">All regions</option>{_opt(["Southern Africa","East Africa & Indian Ocean","Middle East","Asia"])}</select>
+      <span class="count" id="c-count" aria-live="polite"></span>
+    </div>
+    <div class="pgrid" id="call"></div>
   </div>
 </section>
 <section class="sec sand">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">What we plan</span><h2 class="rv d1">Built around <span class="sc">your team.</span></h2></div></div>
-    <div class="tiles">
-      <div class="tile rv"><div class="ic">{SVG['users']}</div><div><b>Team retreats</b><span>Team-building escapes that bring people closer and recharge energy.</span></div></div>
-      <div class="tile rv d1"><div class="ic">{SVG['trophy']}</div><div><b>Incentive travel</b><span>Reward top performers with trips they will talk about for years.</span></div></div>
-      <div class="tile rv d2"><div class="ic">{SVG['chart']}</div><div><b>Executive retreats</b><span>Focused leadership getaways for strategy, planning and connection.</span></div></div>
-      <div class="tile rv"><div class="ic">{SVG['globe']}</div><div><b>Conference travel</b><span>Flights, accommodation and logistics for events abroad.</span></div></div>
-      <div class="tile rv d1"><div class="ic">{SVG['landmark']}</div><div><b>Venues &amp; stays</b><span>Handpicked venues and premium accommodation.</span></div></div>
-      <div class="tile rv d2"><div class="ic">{SVG['heart']}</div><div><b>Experiences</b><span>Activities, dining and culture that make the trip memorable.</span></div></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">The iTravel Corporate Standard</span><h2 class="rv d1">Included in how <span class="sc">we plan.</span></h2></div>
+      <p class="lead rv d2" style="max-width:42ch">Core services available across our corporate packages, with optional enhancements to make the retreat your own.</p></div>
+    <div class="tiles">{"".join(f'<div class="tile rv d{i%3}"><div class="ic">{SVG[ic]}</div><div><b>{t}</b><span>{d}</span></div></div>' for i,(ic,t,d) in enumerate(_services))}</div>
+    <div class="enh rv"><b>Optional enhancements</b><ul>{"".join(f"<li>{x}</li>" for x in ["Professional retreat facilitators","Team-building specialists","Personalised corporate gifts","Branded event materials","Photography and videography","Awards ceremonies and gala dinners","Spa and wellness treatments","Visa assistance","Travel insurance assistance","Premium transport and private charters"])}</ul></div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">Experience levels</span><h2 class="rv d1">Customised to <span class="sc">your standard.</span></h2></div>
+      <p class="lead rv d2" style="max-width:40ch">Tailor-made pricing. Request a Corporate Proposal for a quotation at the level that suits your organisation.</p></div>
+    <div class="models">
+      <div class="model rv"><span class="k">Level one</span><h3>Essential</h3><p>Comfortable accommodation, practical transport arrangements and selected experiences.</p></div>
+      <div class="model hl rv d1"><span class="k">Level two</span><h3>Signature</h3><p>Premium accommodation, curated dining, organised activities and enhanced coordination.</p></div>
+      <div class="model rv d2"><span class="k">Level three</span><h3>Luxury</h3><p>Exclusive properties, private experiences, premium transportation and bespoke arrangements.</p></div>
     </div>
   </div>
 </section>
-<section class="sec" id="enquire">
+<section class="sec sand" id="proposal">
   <div class="wrap split">
-    <div><span class="eyebrow rv">Plan a retreat</span><h2 class="rv d1" style="margin-top:14px">Tell us about <span class="sc">your group.</span></h2>
-      <p class="lead rv d2" style="margin-top:16px">Share a few details and our team will come back with destination ideas and a tailored quote.</p></div>
-    <form class="card form rv d1" data-wa-form="holidays" data-intro="Hi iTravel Corporate! We'd like to plan a corporate retreat." novalidate>
+    <div><span class="eyebrow rv">Corporate proposal</span><h2 class="rv d1" style="margin-top:14px">Request a <span class="sc">Corporate Proposal.</span></h2>
+      <p class="lead rv d2" style="margin-top:16px">Tell us about your organisation and objectives. Our team will come back with a tailored itinerary and quotation.</p>
+      <ul class="ticks rv d3"><li>Tailor-made pricing for your group</li><li>Any retreat can be customised</li><li>One team coordinating every detail</li></ul></div>
+    <form class="card form rv d1" id="cform" data-wa-form="holidays" data-intro="Hi iTravel Corporate! We'd like to request a corporate proposal." novalidate>
       <div class="row">
-        <div class="fl"><label for="k-co">Company / organisation</label><input id="k-co" name="company" data-label="Company" required autocomplete="organization" data-msg="Please add your company name."><div class="err"></div></div>
-        <div class="fl"><label for="k-name">Contact person</label><input id="k-name" name="contact" data-label="Contact" required autocomplete="name" data-msg="Please add a contact name."><div class="err"></div></div>
+        <div class="fl"><label for="k-name">Full name</label><input id="k-name" name="name" data-label="Name" required autocomplete="name" data-msg="Please add your full name."><div class="err"></div></div>
+        <div class="fl"><label for="k-co">Company or organisation</label><input id="k-co" name="company" data-label="Company" required autocomplete="organization" data-msg="Please add your company or organisation."><div class="err"></div></div>
       </div>
       <div class="row">
-        <div class="fl"><label for="k-phone">Phone / WhatsApp</label><input id="k-phone" name="phone" data-label="Phone" type="tel" required autocomplete="tel" data-msg="Please add a valid number."><div class="err"></div></div>
-        <div class="fl"><label for="k-size">Group size</label><select id="k-size" name="size" data-label="Group size"><option>Under 10</option><option>10–25</option><option>26–50</option><option>50+</option></select></div>
+        <div class="fl"><label for="k-pos">Position</label><input id="k-pos" name="position" data-label="Position" autocomplete="organization-title"></div>
+        <div class="fl"><label for="k-mail">Email address</label><input id="k-mail" name="email" data-label="Email" type="email" required autocomplete="email" data-msg="Please add a valid email address."><div class="err"></div></div>
       </div>
       <div class="row">
-        <div class="fl"><label for="k-type">Type of trip</label><select id="k-type" name="type" data-label="Type"><option>Team retreat</option><option>Executive retreat</option><option>Incentive travel</option><option>Conference travel</option><option>Not sure yet</option></select></div>
-        <div class="fl"><label for="k-when">When</label><select id="k-when" name="when" data-label="When">{MONTH_OPTS}</select></div>
+        <div class="fl"><label for="k-phone">Phone or WhatsApp number</label><input id="k-phone" name="phone" data-label="Phone" type="tel" required autocomplete="tel" data-msg="Please add a valid number."><div class="err"></div></div>
+        <div class="fl"><label for="k-dest">Preferred destination</label><select id="k-dest" name="destination" data-label="Destination"><option>Not sure yet</option>{_opt(_dests)}</select></div>
       </div>
-      <div class="fl"><label for="k-note">Anything else? <span class="hint">(optional)</span></label><textarea id="k-note" name="note" data-label="Notes" placeholder="Destination ideas, budget, goals…"></textarea></div>
-      <div class="acts"><button class="btn wa" type="submit">{SVG['wa']}Send on WhatsApp</button><span class="hint">Opens WhatsApp with your details filled in.</span></div>
+      <div class="row">
+        <div class="fl"><label for="k-pkg">Selected retreat package</label><select id="k-pkg" name="package" data-label="Package"><option>Tailor-made / not sure yet</option>{_opt(_pkgs)}</select></div>
+        <div class="fl"><label for="k-obj">Retreat objective</label><select id="k-obj" name="objective" data-label="Objective"><option>Leadership planning</option><option>Team building</option><option>Employee rewards</option><option>Conferences</option><option>Wellness</option><option>International business exposure</option></select></div>
+      </div>
+      <div class="row">
+        <div class="fl"><label for="k-pax">Number of travellers</label><input id="k-pax" name="travellers" data-label="Travellers" type="number" min="1" inputmode="numeric" required data-msg="Please add the number of travellers."><div class="err"></div></div>
+        <div class="fl"><label for="k-when">Preferred travel dates</label><input id="k-when" name="dates" data-label="Dates" placeholder="e.g. March 2027, flexible"></div>
+      </div>
+      <div class="row">
+        <div class="fl"><label for="k-bud">Estimated budget <span class="hint">(optional)</span></label><input id="k-bud" name="budget" data-label="Budget" placeholder="Per person or total"></div>
+        <div class="fl"><label for="k-lvl">Preferred experience level</label><select id="k-lvl" name="level" data-label="Level"><option>Not sure yet</option><option>Essential</option><option>Signature</option><option>Luxury</option></select></div>
+      </div>
+      <div class="fl"><label for="k-note">Additional requirements <span class="hint">(optional)</span></label><textarea id="k-note" name="note" data-label="Requirements" placeholder="Meeting space, dietary needs, activities, enhancements…"></textarea></div>
+      <div class="acts"><button class="btn wa" type="submit">{SVG['wa']}Send on WhatsApp</button><span class="hint">Opens WhatsApp with your details filled in. Nothing is booked until our team confirms.</span></div>
       <p class="sent hint" hidden>WhatsApp opened in a new tab. Press send there to reach our team.</p>
     </form>
   </div>
 </section>
-</main>""" + footer()
+<section class="sec navy">
+  <div class="wrap" style="text-align:center;max-width:760px">
+    <h2 class="rv">Your People. Your Purpose. <span class="sc">Our Journey.</span></h2>
+    <p class="lead rv d1" style="margin:18px auto 28px;color:rgba(255,255,255,.8)">Whether you are planning a leadership getaway, rewarding exceptional performance or bringing your organisation together, we create extraordinary experiences tailored to your objectives.</p>
+    <a class="btn rv d2" href="#proposal">Let's Plan Your Corporate Retreat {SVG['arrow']}</a>
+  </div>
+</section>
+</main>
+<dialog class="dlg cpk" id="cpk" aria-labelledby="cpk-t">
+  <div class="dh"><img src="" alt=""><div><small></small><h3 id="cpk-t"></h3></div><button class="x" type="button" aria-label="Close">×</button></div>
+  <div class="cpk-b"></div>
+</dialog>""" + footer(f'\n<script src="/assets/js/corp.js?v={V("assets/js/corp.js")}"></script>')
 
 # ---------------- CONTACT ----------------
 contact = head("Contact iTravel Holidays | Harare, Zimbabwe",
