@@ -344,8 +344,8 @@ club = head("iTravel Club | Luxury small-group journeys | We don't do ordinary",
 
 <section class="sec sand">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Meet the travel personalities</span><h2 class="rv d1">Wear your <span class="sc">travel personality.</span></h2>
-      <p class="lead rv d2">The exclusive T-shirt collection: twelve travel personalities, in iTravel Club and iTravel Holidays editions. Find yours, then ask us about sizes and availability.</p></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">Travel personas</span><h2 class="rv d1">Find your <span class="sc">travel persona.</span></h2>
+      <p class="lead rv d2">Twelve iTravel Club travel personas, each with its own exclusive T-shirt. Find the one that is you, then ask us about sizes and availability.</p></div>
       <a class="btn navy rv d2" href="{wa(WA_C, "Hi iTravel Club! I'd like to ask about the T-shirt collection: sizes and availability.")}" target="_blank" rel="noopener">{SVG['wa']}Ask about merch</a></div>
     <div class="shirts" id="shirts"></div>
   </div>
@@ -390,7 +390,7 @@ club = head("iTravel Club | Luxury small-group journeys | We don't do ordinary",
       <div class="fl"><label for="c-email">Email <span class="hint">(optional)</span></label><input id="c-email" name="email" data-label="Email" type="email" autocomplete="email"></div>
       <div class="row">
         <div class="fl"><label for="c-j">Journey of interest</label><select id="c-j" name="journey" data-label="Journey"><option>Not sure yet</option><option>Dubai · Feb 2027</option><option>Thailand · Apr 2027</option><option>Zanzibar · Aug 2027</option><option>Bali · Sep 2027</option><option>Europe Cruise · Oct–Nov 2027</option><option>Japan · Nov 2027</option></select></div>
-        <div class="fl"><label for="c-p">Your travel personality</label><select id="c-p" name="personality" data-label="Personality"><option>Explorer</option><option>Foodie</option><option>Adventurer</option><option>Culture lover</option><option>Beach seeker</option><option>City chaser</option></select></div>
+        <div class="fl"><label for="c-p">Your travel persona</label><select id="c-p" name="personality" data-label="Persona"><option>Not sure yet</option><option>Road Trip Rebel</option><option>Sassy Jetsetter</option><option>Last Minute Legend</option><option>The Foodie</option><option>Wild at Heart</option><option>Adrenaline Junkie</option><option>Safari Soul</option><option>Runner at Heart</option><option>Budget Boss</option><option>The Island Lover</option><option>History Hunter</option><option>We Be Trippin'</option></select></div>
       </div>
       <div class="acts"><button class="btn wa" type="submit">{SVG['wa']}Send on WhatsApp</button><span class="hint">Opens WhatsApp to 0720 030 199 with your details filled in.</span></div>
       <p class="sent hint" hidden>WhatsApp opened in a new tab. Press send there to reach the iTravel Club team.</p>

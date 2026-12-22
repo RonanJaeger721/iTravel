@@ -220,7 +220,7 @@
   if (sh) {
     sh.innerHTML = IT.shirts.map(s => `
       <button class="shirt rv" data-lb="/assets/img/${s.img}.webp" aria-label="View ${s.name} T-shirt larger">
-        <div class="im"><img loading="lazy" src="/assets/img/${s.img}.webp" alt="iTravel Club ${s.name} T-shirt" width="720" height="865"></div>
+        <div class="im"><img loading="lazy" src="/assets/img/${s.img}.webp" alt="iTravel Club ${s.name} T-shirt" width="800" height="1000"></div>
         <div class="t"><b>${s.name}</b><span>${s.line}</span></div></button>`).join("");
     watch();
   }
