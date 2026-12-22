@@ -243,7 +243,7 @@ holidays = head("Holiday Packages | iTravel Holidays",
                 "16 holiday packages from Harare with flights, visa and breakfast included, payable in easy installments. Dubai, Zanzibar, Thailand, Bali, Mauritius, Cape Town, Japan, Egypt and more - prices per person.",
                 "/holidays/", U("1512453979798-5ea266f8880c", 1200)) + header("/holidays/") + page_hero(
     "Flights · Visa · Breakfast included", 'Holiday <span class="sc" style="color:#ffb27a">packages</span>',
-    "Sixteen handpicked escapes, priced per person with return flights, visa and breakfast included. Filter by region or style, enquire in one tap, and pay for your holiday in easy installments.",
+    "Discover a world of extraordinary escapes, thoughtfully curated for unforgettable experiences. From tropical island retreats and vibrant city breaks to luxury beach holidays and cultural adventures, explore our handpicked holiday collections designed to make travelling effortless. Enjoy carefully planned packages, with flexible payment options to make your next journey a reality.",
     U("1589394815804-964ed0be2eb5", 2000), "Holidays", "Longtail boat in turquoise water, Phi Phi, Thailand") + f"""
 <main id="main">
 <section class="sec" id="packages" style="padding-top:40px">
@@ -421,9 +421,27 @@ education = head("iTravel Education | Global Educational Tours for Schools, Univ
 
 <section class="sec sand">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Destinations</span><h2 class="rv d1">Learning <span class="sc">beyond borders.</span></h2>
-      <p class="lead rv d2">International educational experiences that inspire, educate and open global opportunities for students. Travel dates are planned around each school's calendar, and customised destinations are available based on your school's objectives and budget.</p></div></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">Global Learning Journeys</span><h2 class="rv d1">Beyond Classrooms. <span class="sc">Beyond Borders.</span></h2>
+      <p class="lead rv d2">The world is your classroom. Each destination is a signature educational tour with its own learning theme, experiences and inclusions. Travel dates are planned around each school's calendar, and customised destinations are available based on your school's objectives and budget.</p></div></div>
+    <div class="fmts rv"><div><b>Junior Discovery Tours</b><span>Ages 12 to 17. Designed around school subjects, practical learning and exposure.</span></div><div><b>Global Academic Tours</b><span>Ages 18+. Designed around universities, careers, business, technology and professional development.</span></div></div>
     <div class="cal" id="cal"></div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">Signature collections</span><h2 class="rv d1">Tours grouped by <span class="sc">learning goal.</span></h2></div>
+      <p class="lead rv d2" style="max-width:40ch">Every journey has a learning objective, an experiential component and a memorable cultural experience.</p></div>
+    <div class="ecoll"><div class="rv d0"><b>Future Innovators</b><span>Japan, Singapore, Taiwan</span></div><div class="rv d1"><b>Global Business Leaders</b><span>Dubai, China, Singapore</span></div><div class="rv d2"><b>Young Engineers</b><span>Germany, Japan, Taiwan</span></div><div class="rv d0"><b>Art &amp; Heritage Explorers</b><span>Italy, France, Spain</span></div><div class="rv d1"><b>Green Future Explorers</b><span>Denmark, Singapore</span></div><div class="rv d2"><b>Global Scholars</b><span>United Kingdom, France, Germany</span></div></div>
+    <div class="einc">
+      <div class="rv"><h3>Standard inclusions</h3><ul class="ticks"><li>Return economy-class international flights</li><li>Hotel accommodation</li><li>Daily breakfast</li><li>Airport transfers</li><li>Scheduled educational excursions</li><li>Selected attraction and museum entrance fees</li><li>Group ground transportation</li><li>Professional tour coordination</li><li>Educational activity booklet</li><li>Travel insurance</li><li>Pre-departure orientation for students and parents</li><li>Emergency contact and group support arrangements</li></ul></div>
+      <div class="rv d1"><h3>Available at additional cost</h3><ul class="dots"><li>Lunch and dinner packages</li><li>Visa application assistance and applicable visa fees</li><li>Additional excursions</li><li>Specialised academic workshops</li><li>Additional nights</li><li>Single-room accommodation</li><li>Extra baggage allowance where available</li></ul>
+        <p class="fine" style="margin-top:18px">All visits to universities, companies, research centres and industrial facilities are subject to availability, institutional approval and age requirements. Flights, visa fees and other inclusions are confirmed in each final quotation.</p></div>
+    </div>
+    <div class="models" style="margin-top:34px">
+      <div class="model rv"><span class="k">For schools</span><h3>School Partnership Programme</h3><p>Schools choose a destination and iTravel curates an annual educational tour for their students.</p></div>
+      <div class="model hl rv d1"><span class="k">Holidays</span><h3>International Student Discovery Camps</h3><p>Holiday-based international learning experiences combining education, cultural immersion and recreation.</p></div>
+      <div class="model rv d2"><span class="k">Older students</span><h3>University &amp; Career Exposure Tours</h3><p>Tailored journeys for older students exploring university options, career paths and international industries.</p></div>
+    </div>
   </div>
 </section>
 
@@ -534,7 +552,11 @@ education = head("iTravel Education | Global Educational Tours for Schools, Univ
     </form>
   </div>
 </section>
-</main>""" + LB + footer()
+</main>
+<dialog class="dlg cpk" id="edlg" aria-labelledby="edlg-t">
+  <div class="dh"><img src="" alt=""><div><small></small><h3 id="edlg-t"></h3></div><button class="x" type="button" aria-label="Close">×</button></div>
+  <div class="cpk-b"></div>
+</dialog>""" + LB + footer()
 
 # ---------------- ABOUT ----------------
 about = head("About iTravel Holidays | More Than Travel. A World of Experiences.",

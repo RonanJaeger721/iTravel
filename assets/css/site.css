@@ -587,3 +587,24 @@ section{position:relative}
 .cpk-b .acts{margin-top:18px}
 @media (max-width:900px){.ccats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.ccats{grid-template-columns:1fr}.ccols{grid-template-columns:1fr}.cpk .dh{height:180px}.cpc .ft{flex-direction:column;align-items:stretch}}
+/* education tours */
+.cal .ro{grid-template-columns:120px 1fr auto}
+.cal h3 .du{font-family:var(--f-b,inherit);font-size:.8rem;font-weight:700;color:var(--orange);margin-left:8px;letter-spacing:.04em}
+.eacts{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.eacts .btn{min-height:42px;padding:0 18px;font-size:.88rem;color:var(--navy)}
+.fmts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:26px}
+.fmts div{padding:20px 22px;border-radius:var(--r);background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.fmts b{font-family:var(--f-d);font-size:1.25rem;font-weight:500;color:var(--navy)}
+.fmts span{color:var(--muted);font-size:.93rem}
+.ecoll{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ecoll div{padding:20px 22px;border-radius:var(--r);border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;gap:4px}
+.ecoll b{font-family:var(--f-d);font-size:1.2rem;font-weight:500;color:var(--navy)}
+.ecoll span{color:var(--green-2);font-weight:700;font-size:.88rem}
+.einc{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:34px;padding:30px;border-radius:var(--r-l);background:var(--sand-2)}
+.einc h3{font-size:1.4rem;margin-bottom:14px}
+.einc .ticks{display:grid;gap:8px}
+.dots{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.dots li{padding-left:16px;position:relative;color:var(--muted)}
+.dots li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--orange)}
+@media (max-width:860px){.cal .ro{grid-template-columns:90px 1fr}.cal .th{width:90px}.eacts{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}.ecoll{grid-template-columns:1fr 1fr}.einc,.fmts{grid-template-columns:1fr}}
+@media (max-width:520px){.ecoll{grid-template-columns:1fr}.einc{padding:22px}}

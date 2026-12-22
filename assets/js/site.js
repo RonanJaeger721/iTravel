@@ -231,11 +231,27 @@
     cal.innerHTML = IT.edu.map(c => `
       <div class="ro rv">
         <div class="th"><img loading="lazy" src="${IT.U(c.img, 400)}" alt="${c.country}"></div>
-        <div><h3>${c.country}</h3><div class="tm">${c.theme}</div><ul>${c.points.map(p => `<li>${p}</li>`).join("")}</ul></div>
-        <a class="link ask" href="#partner" data-dest="${c.country}">Plan this tour ${ICON.arrow.replace("<svg", '<svg width="16" height="16"')}</a>
+        <div><h3>${c.country} <small class="du">${c.dur}</small></h3><div class="tm">${c.theme}</div><ul>${c.points.map(p => `<li>${p}</li>`).join("")}</ul></div>
+        <div class="eacts"><button class="btn ghost" type="button" data-tour="${c.country}">View tour</button><a class="link ask" href="#partner" data-dest="${c.country}">Request School Quotation ${ICON.arrow.replace("<svg", '<svg width="16" height="16"')}</a></div>
       </div>`).join("");
     watch();
-    $$("[data-dest]", cal).forEach(a => a.addEventListener("click", () => { const s = $("#s-dest"); if (s) s.value = a.dataset.dest; }));
+    document.addEventListener("click", e => { const a = e.target.closest("[data-dest]"); if (!a) return; const s = $("#s-dest"); if (s) s.value = a.dataset.dest; const d = $("#edlg"); if (d && d.open) d.close(); });
+    const ed = $("#edlg");
+    if (ed) {
+      const li = xs => `<ul>${xs.map(x => `<li>${x}</li>`).join("")}</ul>`;
+      document.addEventListener("click", e => {
+        const b = e.target.closest("[data-tour]"); if (!b) return;
+        const c = IT.edu.find(x => x.country === b.dataset.tour);
+        $(".dh img", ed).src = IT.U(c.img, 1100); $(".dh img", ed).alt = c.country;
+        $(".dh small", ed).textContent = `${c.country} · ${c.dur}`; $("#edlg-t").textContent = c.theme;
+        $(".cpk-b", ed).innerHTML = `<h4>Tour concept</h4><p>${c.concept}</p><h4>Educational experiences</h4>${li(c.exp)}<h4>Package inclusions</h4>${li(c.inc)}
+          <p class="fine" style="margin-top:16px">Visits to universities, companies, research centres and industrial facilities are subject to availability, institutional approval and age requirements. Flights, visa fees and other inclusions are confirmed in each final quotation.</p>
+          <div class="acts" style="margin-top:16px"><a class="btn" href="#partner" data-dest="${c.country}">Request School Quotation</a></div>`;
+        $(".cpk-b", ed).scrollTop = 0; ed.showModal();
+      });
+      $(".x", ed).addEventListener("click", () => ed.close());
+      ed.addEventListener("click", e => { if (e.target === ed) ed.close(); });
+    }
   }
 
   /* club slides rail */
