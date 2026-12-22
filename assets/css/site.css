@@ -611,3 +611,33 @@ section{position:relative}
 .shirt .im{aspect-ratio:4/5;background:#f7f7f5}
 .shirt img{object-fit:contain}
 .shirt:hover img{transform:scale(1.03)}
+/* club personas lineup + shop */
+.shirts,.shirts{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.shirts::-webkit-scrollbar{display:none}
+.shirt{scroll-snap-align:start;position:relative}
+.shirt .no{position:absolute;top:12px;left:14px;z-index:2;font-family:var(--f-d);font-size:1rem;color:var(--orange);font-weight:600}
+.subnav{background:var(--navy)}
+.subnav .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.subnav a{padding:22px 24px;color:#fff;display:flex;flex-direction:column;gap:4px;border-left:1px solid rgba(255,255,255,.14);transition:background .25s}
+.subnav a:first-child{border-left:0}
+.subnav a:hover{background:rgba(255,255,255,.06)}
+.subnav b{font-family:var(--f-d);font-size:1.15rem;font-weight:500}
+.subnav span{font-size:.85rem;color:rgba(255,255,255,.72)}
+.scoll{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}
+.scoll div{padding:20px 22px;border-radius:var(--r);background:var(--navy);color:#fff;display:flex;flex-direction:column;gap:4px}
+.scoll b{font-family:var(--f-d);font-size:1.25rem;font-weight:500}
+.scoll span{font-size:.88rem;color:rgba(255,255,255,.75)}
+.prods{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.prod{padding:20px;border-radius:var(--r);background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:6px;transition:transform .3s var(--ease),box-shadow .3s}
+.prod:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.prod .no{font-family:var(--f-d);color:var(--orange);font-size:.95rem}
+.prod small{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-2)}
+.prod b{font-family:var(--f-d);font-size:1.2rem;font-weight:500;color:var(--navy)}
+.prod>span:not(.no){font-size:.88rem;color:var(--muted);flex:1}
+.prod .link{font-size:.85rem;align-self:flex-start;margin-top:6px}
+.gift{margin-top:26px;padding:30px 32px;border-radius:var(--r-l);background:var(--navy);color:#fff;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.gift h3{font-size:1.7rem;margin-top:8px}
+.gift p{margin:8px 0 0;color:rgba(255,255,255,.78);max-width:56ch}
+@media (max-width:1100px){.prods{grid-template-columns:repeat(3,1fr)}.shirts{grid-auto-columns:calc((100% - 36px)/3)}}
+@media (max-width:760px){.subnav .wrap{grid-template-columns:1fr}.subnav a{border-left:0;border-top:1px solid rgba(255,255,255,.14);padding:16px 4px}.subnav a:first-child{border-top:0}.scoll{grid-template-columns:1fr}.prods{grid-template-columns:1fr 1fr}.shirts{grid-auto-columns:72%}}
+@media (max-width:420px){.prods{grid-template-columns:1fr}}

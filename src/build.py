@@ -294,6 +294,7 @@ club = head("iTravel Club | Luxury small-group journeys | We don't do ordinary",
     "iTravel Club is a curated travel lifestyle community that brings together like-minded people for luxury small-group journeys and unforgettable experiences.",
     U("1613395877344-13d4a8e0d49e", 2000), "iTravel Club", "Santorini at golden hour") + f"""
 <main id="main">
+<nav class="subnav" aria-label="iTravel Club"><div class="wrap"><a href="#personas"><b>The Traveller Personas</b><span>Discover your travel personality and shop the T-shirt collection.</span></a><a href="#shop"><b>The Club Shop</b><span>Shop travel accessories, lifestyle merchandise and Club essentials.</span></a><a href="#join"><b>Join the Club</b><span>Discover our journeys, experiences and exclusive Club offerings.</span></a></div></nav>
 <section class="sec navy">
   <div class="wrap">
     <div class="head"><div class="l"><span class="eyebrow rv">Our travel philosophy</span><h2 class="rv d1">Different destinations. <span class="sc">Same vibe.</span></h2></div>
@@ -342,12 +343,33 @@ club = head("iTravel Club | Luxury small-group journeys | We don't do ordinary",
   </div>
 </section>
 
-<section class="sec sand">
+<section class="sec sand" id="personas">
   <div class="wrap">
-    <div class="head"><div class="l"><span class="eyebrow rv">Travel personas</span><h2 class="rv d1">Find your <span class="sc">travel persona.</span></h2>
-      <p class="lead rv d2">Twelve iTravel Club travel personas, each with its own exclusive T-shirt. Find the one that is you, then ask us about sizes and availability.</p></div>
-      <a class="btn navy rv d2" href="{wa(WA_C, "Hi iTravel Club! I'd like to ask about the T-shirt collection: sizes and availability.")}" target="_blank" rel="noopener">{SVG['wa']}Ask about merch</a></div>
+    <div class="head"><div class="l"><span class="eyebrow rv">The Traveller Personas</span><h2 class="rv d1">Different Personalities. <span class="sc">Shared Passports.</span></h2>
+      <p class="lead rv d2">Not every traveller travels the same way. Some chase adventure, others chase sunsets, good food, beautiful destinations and unforgettable experiences. Meet the iTravel Club Traveller Personas, a collection of travel-inspired T-shirts celebrating the different personalities that make every journey unique.</p>
+      <p class="rv d2" style="margin-top:10px;font-weight:700;color:var(--navy)">Whatever your travel personality, there's a shirt with your name on it.</p></div>
+      <div class="rail-ctl rv d2"><button type="button" data-srail="-1" aria-label="Previous personas">{SVG['left']}</button><button type="button" data-srail="1" aria-label="Next personas">{SVG['right']}</button></div></div>
     <div class="shirts" id="shirts"></div>
+    <div class="rv" style="margin-top:26px"><a class="btn navy" href="{wa(WA_C, "Hi iTravel Club! I'd like to shop the Traveller Personas T-shirts. Please share sizes, prices and availability.")}" target="_blank" rel="noopener">{SVG['wa']}Shop the Personas</a></div>
+  </div>
+</section>
+<section class="sec" id="shop">
+  <div class="wrap">
+    <div class="head"><div class="l"><span class="eyebrow rv">The Club Shop</span><h2 class="rv d1">Travel Essentials. <span class="sc">Club Style.</span></h2>
+      <p class="lead rv d2">Every great journey deserves the right essentials. Welcome to The Club Shop, your destination for thoughtfully selected travel accessories, lifestyle essentials and exclusive iTravel Club merchandise. From passport holders and luggage tags to travel organisers and everyday travel companions, we've got the little things that make travelling more organised, stylish and enjoyable.</p>
+      <p class="rv d2" style="margin-top:10px;font-weight:700;color:var(--navy)">Pack well. Travel beautifully. Represent the Club.</p></div></div>
+    <div class="scoll">
+      <div class="rv"><b>The Travel Edit</b><span>Passport holders, luggage tags, organisers and packing cubes</span></div>
+      <div class="rv d1"><b>The Club Collection</b><span>T-shirts, caps, tote bags and branded merchandise</span></div>
+      <div class="rv d2"><b>The Journey Essentials</b><span>Travel bottles, pouches, journals and travel accessories</span></div>
+    </div>
+    <div class="prods"><div class="prod rv d0"><span class="no">01</span><small>The Travel Edit</small><b>Passport Holders</b><span>Keep your travel documents together in style.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Passport Holders. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d1"><span class="no">02</span><small>The Travel Edit</small><b>Luggage Tags</b><span>Give your luggage a signature identity.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Luggage Tags. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d2"><span class="no">03</span><small>The Travel Edit</small><b>Travel Organisers</b><span>Keep your travel essentials neatly organised.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Travel Organisers. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d0"><span class="no">04</span><small>The Travel Edit</small><b>Packing Cubes</b><span>Pack smarter and make more room for adventure.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Packing Cubes. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d1"><span class="no">05</span><small>The Club Collection</small><b>Club Caps</b><span>Wear your travel personality everywhere.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Club Caps. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d2"><span class="no">06</span><small>The Club Collection</small><b>Travel Tote Bags</b><span>Your everyday companion, wherever you go.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Travel Tote Bags. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d0"><span class="no">07</span><small>The Travel Edit</small><b>Luggage Straps</b><span>A little extra security with a Club touch.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Luggage Straps. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d1"><span class="no">08</span><small>The Journey Essentials</small><b>Travel Pouches</b><span>For all the little things you need on the go.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Travel Pouches. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d2"><span class="no">09</span><small>The Journey Essentials</small><b>Travel Bottles &amp; Mugs</b><span>Take your favourite travel companion everywhere.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Travel Bottles & Mugs. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="prod rv d0"><span class="no">10</span><small>The Journey Essentials</small><b>Travel Journals</b><span>Document the places, people and moments.</span><a class="link" href="{wa(WA_C, "Hi iTravel Club! I'd like to order from The Club Shop: Travel Journals. Please share prices and availability.")}" target="_blank" rel="noopener">Order on WhatsApp</a></div></div>
+    <div class="gift rv">
+      <div><span class="eyebrow w">Gifting</span><h3>The Frequent Traveller Box</h3><p>A passport holder, luggage tag, travel pouch, journal and Club T-shirt in one box. A lovely gift for the traveller in your life.</p></div>
+      <a class="btn" href="{wa(WA_C, "Hi iTravel Club! I'd like to order The Frequent Traveller Box. Please share the price and availability.")}" target="_blank" rel="noopener">{SVG['wa']}Explore the Club Shop</a>
+    </div>
+    <p class="rv" style="margin-top:30px;font-family:var(--f-d);font-style:italic;font-size:clamp(1.3rem,2.2vw,1.8rem);color:var(--navy);text-align:center">We don't just take you places. <span style="color:var(--orange)">We celebrate the kind of traveller you are.</span></p>
+    <p class="fine" style="text-align:center">Open to everyone, not just iTravel travellers. Orders, prices and availability are confirmed on WhatsApp.</p>
   </div>
 </section>
 
@@ -390,7 +412,7 @@ club = head("iTravel Club | Luxury small-group journeys | We don't do ordinary",
       <div class="fl"><label for="c-email">Email <span class="hint">(optional)</span></label><input id="c-email" name="email" data-label="Email" type="email" autocomplete="email"></div>
       <div class="row">
         <div class="fl"><label for="c-j">Journey of interest</label><select id="c-j" name="journey" data-label="Journey"><option>Not sure yet</option><option>Dubai · Feb 2027</option><option>Thailand · Apr 2027</option><option>Zanzibar · Aug 2027</option><option>Bali · Sep 2027</option><option>Europe Cruise · Oct–Nov 2027</option><option>Japan · Nov 2027</option></select></div>
-        <div class="fl"><label for="c-p">Your travel persona</label><select id="c-p" name="personality" data-label="Persona"><option>Not sure yet</option><option>Road Trip Rebel</option><option>Sassy Jetsetter</option><option>Last Minute Legend</option><option>The Foodie</option><option>Wild at Heart</option><option>Adrenaline Junkie</option><option>Safari Soul</option><option>Runner at Heart</option><option>Budget Boss</option><option>The Island Lover</option><option>History Hunter</option><option>We Be Trippin'</option></select></div>
+        <div class="fl"><label for="c-p">Your travel persona</label><select id="c-p" name="personality" data-label="Persona"><option>Not sure yet</option><option>Sassy Jetsetter</option><option>Road Trip Rebel</option><option>Runner at Heart</option><option>The Foodie</option><option>Safari Soul</option><option>Island Lover</option><option>Last-Minute Legend</option><option>Adrenaline Junkie</option><option>History Hunter</option></select></div>
       </div>
       <div class="acts"><button class="btn wa" type="submit">{SVG['wa']}Send on WhatsApp</button><span class="hint">Opens WhatsApp to 0720 030 199 with your details filled in.</span></div>
       <p class="sent hint" hidden>WhatsApp opened in a new tab. Press send there to reach the iTravel Club team.</p>

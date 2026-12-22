@@ -218,8 +218,9 @@
   /* shirts */
   const sh = $("#shirts");
   if (sh) {
-    sh.innerHTML = IT.shirts.map(s => `
-      <button class="shirt rv" data-lb="/assets/img/${s.img}.webp" aria-label="View ${s.name} T-shirt larger">
+    $$("[data-srail]").forEach(b => b.addEventListener("click", () => sh.scrollBy({ left: +b.dataset.srail * sh.clientWidth * .8, behavior: "smooth" })));
+    sh.innerHTML = IT.shirts.map((s, i) => `
+      <button class="shirt rv" data-lb="/assets/img/${s.img}.webp" aria-label="View ${s.name} T-shirt larger"><span class="no">${String(i + 1).padStart(2, "0")}</span>
         <div class="im"><img loading="lazy" src="/assets/img/${s.img}.webp" alt="iTravel Club ${s.name} T-shirt" width="800" height="1000"></div>
         <div class="t"><b>${s.name}</b><span>${s.line}</span></div></button>`).join("");
     watch();
